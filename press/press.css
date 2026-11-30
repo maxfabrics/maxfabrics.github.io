@@ -25,6 +25,12 @@
   background: var(--choco);
 }
 
+/* Film de fiche Google Play en 16:9 (Ramalia, Better Than 99 %) : toute la largeur de sa carte. */
+.trailer.paysage { max-width: none; aspect-ratio: 16 / 9; }
+
+/* Lien vers le film de fiche sur YouTube, sous la vidéo locale. */
+.lien-youtube a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
 /* Galeries sur des rangées pleines : deux colonnes au doigt, cinq (quatre pour les clips) sur grand écran, jamais d'orphelin à gauche. */
 .gallery { --colonnes: 2; --ecart: 0.75rem; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ecart); }
 .gallery > * { flex: 0 0 calc((100% - (var(--colonnes) - 1) * var(--ecart)) / var(--colonnes)); }
@@ -71,6 +77,7 @@
   .gallery.clips { --colonnes: 4; }
   .kit-duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); align-items: stretch; }
   .kit-duo.egal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kit-duo.film-large { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
   .hero-kit { display: grid; grid-template-columns: 1.1fr 1fr; column-gap: 2rem; align-items: center; min-height: 26rem; }
   .hero-kit .hero-texte { padding: 1.5rem 0 3rem; }
   .hero-kit .eventail { --largeur: 14rem; --ecart: 9rem; height: 100%; min-height: 24rem; }
