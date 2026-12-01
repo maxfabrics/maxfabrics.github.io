@@ -1,0 +1,236 @@
+{
+ "annee": 2026,
+ "regle": "France 70 ans (100 si mort pour la France) ; États-Unis par Project Gutenberg, édition de 1930 ou avant pour Wikisource ; Wolne Lektury libre par licence",
+ "sources": [
+  "Project Gutenberg",
+  "Wikisource",
+  "Wolne Lektury"
+ ],
+ "langues": [
+  {
+   "langue": "en",
+   "oeuvres": 35125,
+   "versions": 37617
+  },
+  {
+   "langue": "fr",
+   "oeuvres": 8403,
+   "versions": 9117
+  },
+  {
+   "langue": "fi",
+   "oeuvres": 2821,
+   "versions": 2842
+  },
+  {
+   "langue": "pl",
+   "oeuvres": 2558,
+   "versions": 2569
+  },
+  {
+   "langue": "de",
+   "oeuvres": 1778,
+   "versions": 1834
+  },
+  {
+   "langue": "it",
+   "oeuvres": 951,
+   "versions": 961
+  },
+  {
+   "langue": "nl",
+   "oeuvres": 697,
+   "versions": 727
+  },
+  {
+   "langue": "es",
+   "oeuvres": 623,
+   "versions": 637
+  },
+  {
+   "langue": "hu",
+   "oeuvres": 602,
+   "versions": 610
+  },
+  {
+   "langue": "pt",
+   "oeuvres": 495,
+   "versions": 517
+  },
+  {
+   "langue": "zh",
+   "oeuvres": 205,
+   "versions": 225
+  },
+  {
+   "langue": "sv",
+   "oeuvres": 207,
+   "versions": 208
+  },
+  {
+   "langue": "el",
+   "oeuvres": 158,
+   "versions": 165
+  },
+  {
+   "langue": "ca",
+   "oeuvres": 74,
+   "versions": 74
+  },
+  {
+   "langue": "la",
+   "oeuvres": 72,
+   "versions": 73
+  },
+  {
+   "langue": "da",
+   "oeuvres": 69,
+   "versions": 69
+  },
+  {
+   "langue": "eo",
+   "oeuvres": 51,
+   "versions": 51
+  },
+  {
+   "langue": "tl",
+   "oeuvres": 26,
+   "versions": 26
+  },
+  {
+   "langue": "fy",
+   "oeuvres": 18,
+   "versions": 18
+  },
+  {
+   "langue": "no",
+   "oeuvres": 14,
+   "versions": 14
+  },
+  {
+   "langue": "cy",
+   "oeuvres": 10,
+   "versions": 10
+  },
+  {
+   "langue": "af",
+   "oeuvres": 9,
+   "versions": 9
+  },
+  {
+   "langue": "bg",
+   "oeuvres": 5,
+   "versions": 5
+  },
+  {
+   "langue": "is",
+   "oeuvres": 5,
+   "versions": 5
+  },
+  {
+   "langue": "sl",
+   "oeuvres": 5,
+   "versions": 5
+  },
+  {
+   "langue": "ga",
+   "oeuvres": 5,
+   "versions": 5
+  },
+  {
+   "langue": "sr",
+   "oeuvres": 4,
+   "versions": 4
+  },
+  {
+   "langue": "cs",
+   "oeuvres": 4,
+   "versions": 4
+  },
+  {
+   "langue": "ro",
+   "oeuvres": 4,
+   "versions": 4
+  },
+  {
+   "langue": "ja",
+   "oeuvres": 3,
+   "versions": 3
+  },
+  {
+   "langue": "ru",
+   "oeuvres": 3,
+   "versions": 3
+  },
+  {
+   "langue": "gl",
+   "oeuvres": 3,
+   "versions": 3
+  },
+  {
+   "langue": "gla",
+   "oeuvres": 2,
+   "versions": 2
+  },
+  {
+   "langue": "he",
+   "oeuvres": 2,
+   "versions": 2
+  },
+  {
+   "langue": "myn",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "oc",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "nah",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "mi",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "enm",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "arp",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "rmq",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "oji",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "et",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "sco",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "bo",
+   "oeuvres": 1,
+   "versions": 1
+  }
+ ]
+}
