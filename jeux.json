@@ -51,10 +51,24 @@
       "live": true
     },
     {
+      "id": "ramalia",
+      "package": "com.maxfabrics.ramalia",
+      "name": "Ramalia",
+      "icon": "jeux/ramalia.png",
+      "live": true
+    },
+    {
       "id": "better_than_99",
       "package": "com.maxfabrics.betterthan99",
       "name": "Better Than 99%",
       "icon": "jeux/better_than_99.png",
+      "live": true
+    },
+    {
+      "id": "treevy",
+      "package": "com.maxfabrics.treevy",
+      "name": "Treevy",
+      "icon": "jeux/treevy.png",
       "live": true
     }
   ]
