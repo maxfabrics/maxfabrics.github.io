@@ -70,6 +70,13 @@
       "name": "Treevy",
       "icon": "jeux/treevy.png",
       "live": true
+    },
+    {
+      "id": "million_layers",
+      "package": "com.maxfabrics.millionlayers",
+      "name": "Million Layers",
+      "icon": "jeux/million_layers.png",
+      "live": true
     }
   ]
 }
