@@ -1,0 +1,122 @@
+{
+  "maj": "2026-12-09",
+  "taux": [
+    {
+      "id": "fr-livret-a",
+      "pays": "FR",
+      "nom": "Livret A",
+      "taux": 170,
+      "depuis": "2026-08-01",
+      "source": "Journal officiel",
+      "type": "savings"
+    },
+    {
+      "id": "fr-ldds",
+      "pays": "FR",
+      "nom": "LDDS",
+      "taux": 170,
+      "depuis": "2026-08-01",
+      "source": "Journal officiel",
+      "type": "savings"
+    },
+    {
+      "id": "fr-lep",
+      "pays": "FR",
+      "nom": "LEP",
+      "taux": 250,
+      "depuis": "2026-08-01",
+      "source": "Journal officiel",
+      "type": "savings"
+    },
+    {
+      "id": "fr-cel",
+      "pays": "FR",
+      "nom": "CEL",
+      "taux": 125,
+      "depuis": "2026-08-01",
+      "source": "Journal officiel",
+      "type": "savings"
+    },
+    {
+      "id": "ie-savings-bond",
+      "pays": "IE",
+      "nom": "Savings Bond (3 years)",
+      "taux": 196,
+      "depuis": "2026-08-30",
+      "source": "NTMA",
+      "type": "savings"
+    },
+    {
+      "id": "ie-savings-certificate",
+      "pays": "IE",
+      "nom": "Savings Certificate (5 years)",
+      "taux": 229,
+      "depuis": "2026-08-30",
+      "source": "NTMA",
+      "type": "savings"
+    },
+    {
+      "id": "ie-instalment-savings",
+      "pays": "IE",
+      "nom": "Instalment Savings (6 years)",
+      "taux": 233,
+      "depuis": "2026-08-30",
+      "source": "NTMA",
+      "type": "savings"
+    },
+    {
+      "id": "ie-solidarity-bond",
+      "pays": "IE",
+      "nom": "National Solidarity Bond (10 years)",
+      "taux": 266,
+      "depuis": "2026-08-30",
+      "source": "NTMA",
+      "type": "savings"
+    },
+    {
+      "id": "pt-certificados-aforro-f",
+      "pays": "PT",
+      "nom": "Certificados de Aforro (Série F)",
+      "taux": 250,
+      "depuis": "2026-12-01",
+      "source": "IGCP",
+      "type": "savings"
+    },
+    {
+      "id": "jp-jgb-floating-10",
+      "pays": "JP",
+      "nom": "個人向け国債 変動10年",
+      "taux": 183,
+      "depuis": "2026-12-07",
+      "source": "財務省",
+      "type": "savings"
+    },
+    {
+      "id": "jp-jgb-fixed-5",
+      "pays": "JP",
+      "nom": "個人向け国債 固定5年",
+      "taux": 216,
+      "depuis": "2026-12-07",
+      "source": "財務省",
+      "type": "savings"
+    },
+    {
+      "id": "jp-jgb-fixed-3",
+      "pays": "JP",
+      "nom": "個人向け国債 固定3年",
+      "taux": 192,
+      "depuis": "2026-12-07",
+      "source": "財務省",
+      "type": "savings"
+    },
+    {
+      "id": "us-i-bonds",
+      "pays": "US",
+      "nom": "I Bonds",
+      "taux": 551,
+      "depuis": "2026-11-01",
+      "source": "U.S. Treasury",
+      "type": "savings"
+    }
+  ]
+}
