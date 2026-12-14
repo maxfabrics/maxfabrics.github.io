@@ -25,7 +25,7 @@
 
   <main>
     <h1>Vos livres restent sur votre téléphone</h1>
-    <p class="lead">Politique de confidentialité de Bifolio, le lecteur double page d'Ombelle · Dernière mise à jour : 10 décembre 2026</p>
+    <p class="lead">Politique de confidentialité de Bifolio, le lecteur double page d'Ombelle · Dernière mise à jour : 14 décembre 2026</p>
 
     <p>Bifolio ouvre les BD, mangas et livres numériques que vous possédez (CBZ, ZIP, dossiers d'images, PDF, EPUB) et les affiche en double page. Vos fichiers restent sur votre téléphone : ils ne passent jamais par nos services. Un compte est facultatif : sans lui, votre bibliothèque et votre progression restent aussi sur votre téléphone ; avec lui, leur copie suit votre compte pour vous les rendre sur vos autres appareils. La version gratuite affiche une bannière publicitaire dans la bibliothèque et les réglages, jamais pendant la lecture, qui fonctionne comme expliqué plus bas.</p>
 
@@ -45,6 +45,9 @@
 
     <h2>Classiques gratuits</h2>
     <p>La liste de la Bibliothèque libre est lue sur notre site (maxfabrics.com) ; quand vous téléchargez un livre, le fichier vient directement du Project Gutenberg, et un épisode de Pepper&amp;Carrot directement du site de Pepper&amp;Carrot. Si vous ajoutez le catalogue de Standard Ebooks, l'appli le joint avec l'adresse de votre adhésion, comme un serveur personnel. Ces sites voient l'adresse IP de votre téléphone, comme pour toute page web ; rien d'autre ne leur est transmis.</p>
+
+    <h2>Bibliothèque partagée</h2>
+    <p>Si vous partagez un PDF (compte obligatoire), nous gardons le fichier chez Cloudflare (stockage R2, en Europe) avec son titre, son auteur, sa langue, sa présentation, le nom affiché que vous choisissez (visible de tous), l'identifiant de votre compte et l'état de la vérification. Pour la vérification, Cloudflare (Workers AI) extrait le texte du PDF et en examine des extraits ; ce texte n'est pas gardé. Quand quelqu'un lit ou signale un livre, seule une empreinte de son adresse IP sert, le jour même, à limiter les abus. Un signalement pour droits d'auteur garde le nom, l'adresse e-mail et les détails donnés, le temps de l'examen et de ses suites. Les fichiers partagés et leurs données sont effacés quand vous les retirez ou supprimez votre compte ; seul un compte suspendu pour droits d'auteur garde son identifiant et le nombre de retraits, pour l'empêcher de recommencer. Conditions : maxfabrics.com/ombelle/bifolio/partage.</p>
 
     <h2>Compte facultatif et synchronisation</h2>
     <p>Si vous créez un compte (avec Google ou une adresse e-mail que vous confirmez), nous gardons dans Google Firebase (Cloud Firestore et Authentication, serveurs en Europe pour la base) : votre adresse e-mail, un identifiant, le prénom et la couleur que vous choisissez, la version des conditions acceptée, et pour chaque livre son titre, son auteur, sa série, son format, l'empreinte de son fichier (pas le fichier), la page où vous en êtes, « terminé » et le sens de lecture, ainsi que vos réglages de lecture et vos statistiques. Ces données sont chiffrées pendant le transport et au repos par Google, et seules vous et l'appli y accèdent par votre compte ; elles ne sont pas chiffrées de bout en bout. Elles servent uniquement à vous rendre votre bibliothèque sur vos autres appareils : jamais à la publicité. Les e-mails de compte (confirmation d'adresse, mot de passe oublié) partent par Firebase ; pour certaines messageries françaises, elles peuvent partir par notre prestataire d'envoi Brevo, qui ne reçoit alors que votre adresse et le lien.</p>
