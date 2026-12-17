@@ -34,13 +34,10 @@
     a.badge:active { transform: scale(0.97); }
     a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     .magasins { display: flex; flex-direction: column; align-items: center; }
-    a.appstore { display: flex; align-items: center; justify-content: center; width: 250px; max-width: 78vw; min-height: 72px;
-      margin: 4px 0; padding: 8px 12px; border-radius: 8px; background: var(--accent); color: #fff; font-size: 17px; font-weight: 600;
-      line-height: 1.25; text-decoration: none; box-shadow: 0 8px 14px rgba(0,0,0,.2); transition: transform 120ms ease-out;
-      -webkit-tap-highlight-color: transparent; }
-    a.appstore:active { transform: scale(0.97); }
-    .ios .secours { display: none; }
-    @media (prefers-reduced-motion: reduce) { a.appstore { transition: none; } a.appstore:active { transform: none; opacity: .85; } }
+    a.appstore { display: block; line-height: 0; margin-bottom: 12px; border-radius: 12px; -webkit-tap-highlight-color: transparent; }
+    a.appstore img { height: 72px; width: auto; max-width: 78vw; display: block; }
+    .ios .secours, .android .appstore { display: none; }
+    footer small { display: block; max-width: 52ch; margin: 8px auto 0; font-size: 12px; line-height: 1.45; }
     .gratuit { font-size: 15px; color: var(--encre2); margin: 12px 0 0; }
     .secours { font-size: 14.5px; color: var(--encre2); margin: 12px 0 0; }
     .secours span { display: block; margin-bottom: -6px; }
@@ -67,8 +64,8 @@
     <h1>Bifolio</h1>
     <p class="accroche" data-en="Read your comics and manga as two-page spreads, like a real book.">Lis tes BD et tes mangas en double page, comme dans un vrai livre.</p>
     <div class="magasins">
+      <a class="appstore" data-appstore="com.maxfabrics.bifolio" href="https://apps.apple.com/app/id6841689916"><img src="/assets/app-store-fr.svg" data-src-en="/assets/app-store-en.svg" width="228" height="72" alt="Télécharger dans l’App Store" data-alt-en="Download on the App Store"></a>
       <a class="badge" data-bouton data-paquet="com.maxfabrics.bifolio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bifolio"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" alt="Disponible sur Google Play"></a>
-      <a class="appstore" data-appstore="com.maxfabrics.bifolio" href="https://apps.apple.com/app/id6841689916" data-en="Open in the App Store">Ouvrir dans l’App Store</a>
     </div>
     <p class="gratuit" data-en="Free, on iPhone, iPad and Android.">Gratuit, sur iPhone, iPad et Android.</p>
     <p class="secours">
@@ -87,7 +84,8 @@
     <p class="autres"><a href="/ombelle/telecharger/" data-en="All Ombelle apps">Toutes les applis Ombelle</a></p>
   </main>
   <div class="bandes" aria-hidden="true"><i style="background:#1A2237"></i><i style="background:#E6BA63"></i><i style="background:#2A3452"></i><i style="background:#C99A44"></i><i style="background:#0B0F1C"></i></div>
-  <footer>Bifolio · Ombelle, une marque MaxFabrics</footer>
+  <footer>Bifolio · Ombelle, une marque MaxFabrics
+    <small data-en="Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.">Apple, le logo Apple, iPhone et iPad sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.</small></footer>
   <script src="/assets/telecharger.js"></script>
 </body>
 </html>

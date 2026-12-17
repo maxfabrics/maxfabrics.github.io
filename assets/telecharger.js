@@ -17,7 +17,7 @@
   // Un iPad récent se présente comme un Mac : ses points de contact le trahissent.
   var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
     (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-  if (ios) document.documentElement.classList.add('ios');
+  if (ios || android) document.documentElement.classList.add(ios ? 'ios' : 'android');
 
   // Un clic compté (appli, source, campagne, jour ; rien sur le visiteur) : visible tout de suite sur la page
   // « Installations », là où Google Play range les petites sources en « Autre ». sendBeacon n'attend aucune réponse.
@@ -39,11 +39,9 @@
     a.addEventListener('click', function () { compter(paquet, ''); });
   });
 
-  // App Store : le clic se compte sous la même appli, campagne terminée par « -appstore ». Sur iPhone et iPad, ce
-  // bouton passe devant Google Play.
+  // App Store : le clic se compte sous la même appli, campagne terminée par « -appstore ».
   document.querySelectorAll('[data-appstore]').forEach(function (a) {
     a.addEventListener('click', function () { compter(a.getAttribute('data-appstore'), '-appstore'); });
-    if (ios) a.parentNode.insertBefore(a, a.parentNode.firstChild);
   });
 
   var langue = (navigator.language || 'fr').slice(0, 2).toLowerCase();
@@ -56,6 +54,10 @@
     document.querySelectorAll('img[data-badge]').forEach(function (img) {
       img.src = img.getAttribute('data-badge') + 'google-play-en.png';
       img.alt = 'Get it on Google Play';
+    });
+    document.querySelectorAll('img[data-src-en]').forEach(function (img) {
+      img.src = img.getAttribute('data-src-en');
+      img.alt = img.getAttribute('data-alt-en');
     });
   }
 })();
