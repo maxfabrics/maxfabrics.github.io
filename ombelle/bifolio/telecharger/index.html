@@ -51,6 +51,8 @@
     .iphone b { display: block; font-size: 16px; line-height: 1.3; margin-bottom: 4px; }
     .iphone span { display: block; font-size: 14.5px; color: var(--encre2); line-height: 1.45; }
     .iphone a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 700; font-size: 15px; }
+    .iphone a + a { margin-left: 20px; }
+    .iphone + .iphone { margin-top: 12px; }
     .autres { margin: 18px 0 0; font-size: 15px; }
     .bandes { display: flex; height: 10px; }
     .bandes i { flex: 1; }
@@ -74,6 +76,14 @@
       <a data-paquet="com.maxfabrics.bifolio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bifolio"
          data-en="Open the page in your browser">Ouvrir la fiche dans le navigateur</a>
     </p>
+    <div class="iphone">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg>
+      <div>
+        <b data-en="Support Découvrir">Soutenir Découvrir</b>
+        <span data-en="Help translate the world’s classics for everyone. It’s a gift, not a purchase: it unlocks nothing in the app.">Aidez à traduire les classiques du monde pour tous. C’est un don, pas un achat : il ne débloque rien dans l’appli.</span>
+        <a href="https://fr.tipeee.com/bifolio" rel="noopener">Tipeee</a> <a href="https://ko-fi.com/bifolio" rel="noopener">Ko-fi</a>
+      </div>
+    </div>
     <p class="autres"><a href="/ombelle/telecharger/" data-en="All Ombelle apps">Toutes les applis Ombelle</a></p>
   </main>
   <div class="bandes" aria-hidden="true"><i style="background:#1A2237"></i><i style="background:#E6BA63"></i><i style="background:#2A3452"></i><i style="background:#C99A44"></i><i style="background:#0B0F1C"></i></div>
