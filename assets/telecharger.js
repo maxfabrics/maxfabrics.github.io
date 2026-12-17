@@ -1,4 +1,4 @@
-// Boutons Google Play des pages « lien en bio » (Instagram, TikTok, YouTube). Le navigateur intégré d'Instagram et de
+// Boutons Google Play et App Store des pages « lien en bio » (Instagram, TikTok, YouTube). Le navigateur intégré d'Instagram et de
 // TikTok ouvre mal play.google.com : sur Android, le bouton passe par un lien « intent » qui ouvre directement l'appli
 // Google Play, avec repli sur la page web. La source (?source=tiktok, par défaut « bio ») part dans le referrer de
 // Google Play pour les statistiques d'acquisition. Français par défaut, anglais pour un téléphone dans une autre langue.
@@ -14,6 +14,20 @@
   var referrer = encodeURIComponent('utm_source=' + source + '&utm_medium=lien&utm_campaign=' + campagne +
     (video ? '-' + video : ''));
   var android = /android/i.test(navigator.userAgent);
+  // Un iPad récent se présente comme un Mac : ses points de contact le trahissent.
+  var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+    (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  if (ios) document.documentElement.classList.add('ios');
+
+  // Un clic compté (appli, source, campagne, jour ; rien sur le visiteur) : visible tout de suite sur la page
+  // « Installations », là où Google Play range les petites sources en « Autre ». sendBeacon n'attend aucune réponse.
+  function compter(paquet, magasin) {
+    try {
+      var corps = JSON.stringify({ paquet: paquet, source: source.toLowerCase(),
+        campagne: (campagne + (video ? '-' + video : '') + magasin).toLowerCase() });
+      navigator.sendBeacon('https://retours.maxfabrics.com/v1/clic', new Blob([corps], { type: 'text/plain' }));
+    } catch (e) { /* le comptage ne doit jamais gêner l'ouverture du magasin */ }
+  }
 
   document.querySelectorAll('[data-paquet]').forEach(function (a) {
     var paquet = a.getAttribute('data-paquet');
@@ -22,15 +36,14 @@
       ? 'intent://details?id=' + paquet + '&referrer=' + referrer +
         '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(web) + ';end'
       : web;
-    // Un clic compté (appli, source, campagne, jour ; rien sur le visiteur) : visible tout de suite sur la page
-    // « Installations », là où Google Play range les petites sources en « Autre ». sendBeacon n'attend aucune réponse.
-    a.addEventListener('click', function () {
-      try {
-        var corps = JSON.stringify({ paquet: paquet, source: source.toLowerCase(),
-          campagne: (campagne + (video ? '-' + video : '')).toLowerCase() });
-        navigator.sendBeacon('https://retours.maxfabrics.com/v1/clic', new Blob([corps], { type: 'text/plain' }));
-      } catch (e) { /* le comptage ne doit jamais gêner l'ouverture de Google Play */ }
-    });
+    a.addEventListener('click', function () { compter(paquet, ''); });
+  });
+
+  // App Store : le clic se compte sous la même appli, campagne terminée par « -appstore ». Sur iPhone et iPad, ce
+  // bouton passe devant Google Play.
+  document.querySelectorAll('[data-appstore]').forEach(function (a) {
+    a.addEventListener('click', function () { compter(a.getAttribute('data-appstore'), '-appstore'); });
+    if (ios) a.parentNode.insertBefore(a, a.parentNode.firstChild);
   });
 
   var langue = (navigator.language || 'fr').slice(0, 2).toLowerCase();

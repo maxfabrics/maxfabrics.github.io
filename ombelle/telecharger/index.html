@@ -32,11 +32,6 @@
     a.badge img { width: 190px; height: auto; display: block; }
     a.badge:active { transform: scale(0.97); }
     a:focus-visible { outline: 3px solid var(--sauge); outline-offset: 3px; }
-    .soutien { display: flex; gap: 12px; align-items: flex-start; }
-    .soutien svg { flex: none; width: 24px; height: 24px; color: var(--sauge); margin-top: 2px; }
-    .soutien b { display: block; }
-    .soutien span { display: block; font-size: 15px; color: var(--encre2); line-height: 1.4; }
-    .soutien .liens a { color: var(--sauge); font-weight: 700; display: inline-block; padding: 12px 4px; margin-right: 16px; }
     footer { text-align: center; font-size: 13.5px; color: #F4F1EA; background: var(--sauge); padding: 14px 16px; }
     @media (prefers-reduced-motion: reduce) { a.badge { transition: none; } a.badge:active { transform: none; opacity: .85; } }
   </style>
@@ -48,12 +43,6 @@
     <p class="lead" data-en="Free on Google Play. Made by a solo developer who reads every review.">Gratuites sur Google Play. Faites par un développeur seul, qui lit chaque avis.</p>
   </header>
   <main>
-    <article class="carte soutien">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg>
-      <div><b data-en="Support Découvrir (Bifolio)">Soutenir Découvrir (Bifolio)</b>
-        <span data-en="Help translate the world’s classics for everyone. It’s a gift, not a purchase: it unlocks nothing in the app.">Aidez à traduire les classiques du monde pour tous. C’est un don, pas un achat : il ne débloque rien dans l’appli.</span>
-        <span class="liens"><a href="/soutenir/" data-en="See how to help">Voir comment aider</a></span></div>
-    </article>
     <article class="carte">
       <a class="tete" href="/ombelle/bookhunter/telecharger/"><img src="/ombelle/bookhunter/telecharger/icone.png" alt="" width="72" height="72" loading="lazy">
         <span><b>BookHunter</b><span class="pitch" data-en="Your library, your reading log, and books lent between friends.">Ta bibliothèque, ton suivi de lecture et les livres prêtés entre amis.</span></span></a>
@@ -78,6 +67,11 @@
       <a class="tete" href="/ombelle/rythmea/telecharger/"><img src="/ombelle/rythmea/telecharger/icone.png" alt="" width="72" height="72" loading="lazy">
         <span><b>Rythmea</b><span class="pitch" data-en="Every morning, your recovery, sleep and strain, calculated on your phone from your watch.">Chaque matin, ta récupération, ton sommeil et ton effort, calculés sur ton téléphone à partir de ta montre.</span></span></a>
       <a class="badge" data-bouton data-paquet="com.maxfabrics.rythmea" href="https://play.google.com/store/apps/details?id=com.maxfabrics.rythmea"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" loading="lazy" alt="Disponible sur Google Play"></a>
+    </article>
+    <article class="carte">
+      <a class="tete" href="/ombelle/bifolio/telecharger/"><img src="/ombelle/bifolio/telecharger/icone.png" alt="" width="72" height="72" loading="lazy">
+        <span><b>Bifolio</b><span class="pitch" data-en="Read your comics and manga as two-page spreads, like a real book.">Lis tes BD et tes mangas en double page, comme dans un vrai livre.</span></span></a>
+      <a class="badge" data-bouton data-paquet="com.maxfabrics.bifolio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bifolio"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" loading="lazy" alt="Disponible sur Google Play"></a>
     </article>
   </main>
   <footer>Ombelle, une marque MaxFabrics</footer>
