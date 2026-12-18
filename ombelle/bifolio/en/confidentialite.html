@@ -25,7 +25,7 @@
 
   <main>
     <h1>Your books stay on your phone</h1>
-    <p class="lead">Privacy policy of Bifolio, Ombelle's two-page reader · Last updated: 14 December 2026</p>
+    <p class="lead">Privacy policy of Bifolio, Ombelle's two-page reader · Last updated: 18 December 2026</p>
 
     <p>Bifolio opens the comics, manga and e-books you own (CBZ, ZIP, image folders, PDF, EPUB) and shows them as two-page spreads. Your files stay on your phone: they never go through our services. An account is optional: without it, your library and progress also stay on your phone; with it, their copy follows your account so you find them on your other devices. The free version shows an ad banner in the library and settings, never while you read, which works as explained below.</p>
 
@@ -47,10 +47,13 @@
     <p>The Free Library list is read from our website (maxfabrics.com); when you download a book, the file comes directly from Project Gutenberg, and a Pepper&amp;Carrot episode directly from the Pepper&amp;Carrot website. If you add the Standard Ebooks catalog, the app reaches it with your membership address, like a personal server. These sites see your phone's IP address, as with any web page; nothing else is sent to them.</p>
 
     <h2>Shared Library</h2>
-    <p>If you share a PDF (account required), we store the file with Cloudflare (R2 storage, in Europe) together with its title, author, language, description, the display name you choose (visible to everyone), your account identifier and the state of the check. For the check, Cloudflare (Workers AI) extracts the PDF's text and reviews samples of it; that text is not kept. When someone reads or reports a book, only a fingerprint of their IP address is used, on that day, to limit abuse. A copyright report keeps the name, email address and details given for as long as its review and follow-up need. Shared files and their data are deleted when you remove them or delete your account; only an account suspended for copyright keeps its identifier and number of removals, to stop it from starting again. Terms: maxfabrics.com/ombelle/bifolio/en/partage.</p>
+    <p>If you share a PDF (account required), we store the file with Cloudflare (R2 storage, in Europe) together with its title, author, language, genre, description, the “Shared by its author” label if you asked for it, the display name you choose (visible to everyone), your account identifier and the state of the check. For the check, Cloudflare (Workers AI) extracts the PDF's text and reviews samples of it; that text is not kept. When someone reads or reports a book, only a fingerprint of their IP address is used, on that day, to limit abuse. A copyright report keeps the name, email address and details given for as long as its review and follow-up need. Shared files and their data are deleted when you remove them or delete your account; only an account suspended for copyright keeps its identifier and number of removals, to stop it from starting again. Terms: maxfabrics.com/ombelle/bifolio/en/partage.</p>
 
     <h2>Optional account and sync</h2>
     <p>If you create an account (with Google or an email address you confirm), we keep in Google Firebase (Cloud Firestore and Authentication, database servers in Europe): your email address, an identifier, the first name and color you choose, the version of the terms you accepted, and for each book its title, author, series, format, the fingerprint of its file (not the file), the page you are on, “finished” and the reading direction, along with your reading settings and statistics. This data is encrypted in transit and at rest by Google, and only you and the app access it through your account; it is not end-to-end encrypted. It is used only to give your library back on your other devices: never for advertising. Account emails (address confirmation, forgotten password) are sent by Firebase; for some French mailboxes, they may be sent by our email provider Brevo, which then only receives your address and the link.</p>
+
+    <h2>E-reader view of PDFs</h2>
+    <p>To show a PDF in the e-reader view, the app reads its text on the phone. When a page has no text (a scanned page), it recognises the text in the image, still on the phone: with Google's text recognition (ML Kit) on Android, and Apple's (Vision) on iPhone. Neither the page, nor its image, nor its text is ever sent anywhere; the recognised text stays in the app so it does not have to be recognised again. On Android, ML Kit sends Google technical measurements about how it works (phone model and system, app version, recognition time and errors, an identifier for this installation), which Google uses to check and improve this service; they contain nothing from your books. On iPhone, Vision sends nothing.</p>
 
     <h2>Dictionary</h2>
     <p>When you long-press a word in a book, that word alone is sent to Wiktionary (Wikimedia) to show its definition; Wikimedia then sees your phone's IP address, as with any web page. Nothing else is sent and nothing is kept.</p>
@@ -80,7 +83,7 @@
     <p>The app asks Google Play or the App Store, and our website (maxfabrics.com, hosted by GitHub), whether a more recent version exists, to flag it to you in the library; it sends nothing else. If you have an account, your phone also subscribes, through Google (Firebase Cloud Messaging), to a channel that carries only the app's version number and its language, to receive a notification when an important update comes out; your phone then asks your permission to show notifications. This goes through a technical device identifier, which Google keeps for us and which is not linked to any book. Without an account, none of this happens. Signing out or deleting your account stops these notifications and erases this identifier.</p>
 
     <h2>Google Play statistics</h2>
-    <p>If you agreed to share usage and diagnostic data with Google on your phone, Google Play may show us anonymous, aggregated crash statistics. The app contains no audience measurement tool.</p>
+    <p>If you agreed to share usage and diagnostic data with Google on your phone, Google Play may show us anonymous, aggregated crash statistics. The app contains no audience measurement tool; only the technical measurements of text recognition, described above, go to Google.</p>
 
     <h2>If you write to us</h2>
     <p>Your message and address are only used to reply to you.</p>
