@@ -43,6 +43,11 @@
     a.badge { display: inline-block; line-height: 0; border-radius: .75rem; transition: transform 120ms ease-out; }
     a.badge img { width: 11rem; height: auto; }
     a.badge:active { transform: scale(.97); }
+    .magasins { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+    a.appstore { display: block; line-height: 0; border-radius: .625rem; }
+    a.appstore img { height: 3.25rem; width: auto; display: block; }
+    .android a.appstore { display: none; }
+    footer small { display: block; margin-top: .5rem; font-size: .75rem; }
     a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
     details { border-top: 1px solid rgba(0,0,0,.12); padding: .25rem 0; }
     summary { cursor: pointer; font-weight: 700; padding: .75rem 0; min-height: 2.75rem; }
@@ -83,8 +88,9 @@
 
 <aside class="encart" aria-label="BookHunter">
   <img class="icone" src="/ombelle/bookhunter/telecharger/icone.png" alt="" width="64" height="64" loading="lazy">
-  <div><b>BookHunter</b><span>Your library, your reading log, and books lent between friends. Free on Android.</span></div>
-  <a class="badge" data-bouton data-paquet="com.maxfabrics.bookhunter" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter"><img src="/assets/google-play-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+  <div><b>BookHunter</b><span>Your library, your reading log, and books lent between friends. Free on iPhone and Android.</span></div>
+  <div class="magasins"><a class="appstore" data-appstore="com.maxfabrics.bookhunter" href="https://apps.apple.com/app/id6841142777"><img src="/assets/app-store-en.svg" width="228" height="72" alt="Download on the App Store"></a>
+  <a class="badge" data-bouton data-paquet="com.maxfabrics.bookhunter" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter"><img src="/assets/google-play-en.png" width="646" height="250" alt="Get it on Google Play"></a></div>
 </aside>
 
 <h2>The main alternatives</h2>
@@ -110,13 +116,14 @@
 <details><summary>Do my friends see my ratings and reviews?</summary><p>Not in BookHunter: friends see the shelf you choose to share, never your ratings or reviews.</p></details>
 <aside class="encart" aria-label="BookHunter">
   <img class="icone" src="/ombelle/bookhunter/telecharger/icone.png" alt="" width="64" height="64" loading="lazy">
-  <div><b>BookHunter</b><span>Your library, your reading log, and books lent between friends. Free on Android.</span></div>
-  <a class="badge" data-bouton data-paquet="com.maxfabrics.bookhunter" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter"><img src="/assets/google-play-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+  <div><b>BookHunter</b><span>Your library, your reading log, and books lent between friends. Free on iPhone and Android.</span></div>
+  <div class="magasins"><a class="appstore" data-appstore="com.maxfabrics.bookhunter" href="https://apps.apple.com/app/id6841142777"><img src="/assets/app-store-en.svg" width="228" height="72" alt="Download on the App Store"></a>
+  <a class="badge" data-bouton data-paquet="com.maxfabrics.bookhunter" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter"><img src="/assets/google-play-en.png" width="646" height="250" alt="Get it on Google Play"></a></div>
 </aside>
     </article>
     <p class="autres"><b>More guides :</b> <a href="/en/guides/envelope-budgeting/">The envelope method: how to budget step by step</a> · <a href="/en/guides/identify-a-houseplant-and-water-it/">How to identify a houseplant and know when to water it</a> · <a href="/en/guides/copy-a-wifi-or-gift-card-code/">Copy a Wi-Fi password or gift card code without retyping it</a></p>
   </div>
-  <footer>Guides written by MaxFabrics, maker of the Ombelle apps.</footer>
+  <footer>Guides written by MaxFabrics, maker of the Ombelle apps.<small>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</small></footer>
   <script src="/assets/telecharger.js"></script>
 </body>
 </html>
