@@ -36,6 +36,10 @@
     document.title = t.titre;
     for (const id of ['titre', 'texte', 'etapes', 'validite']) document.getElementById(id).textContent = t[id];
     document.getElementById('installer').textContent = t.installer;
+    // Sur iPhone et iPad (un iPad récent se présente comme un Mac), le bouton mène à l'App Store.
+    if (/iphone|ipad|ipod/i.test(navigator.userAgent) || (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.getElementById('installer').href = 'https://apps.apple.com/app/id6841142777';
+    }
     const copier = document.getElementById('copier');
     copier.textContent = t.copier;
     copier.addEventListener('click', async () => {

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Télécharger BookHunter</title>
-  <meta name="description" content="Ta bibliothèque, ton suivi de lecture et les livres prêtés entre amis. BookHunter, gratuit sur Google Play.">
+  <meta name="description" content="Ta bibliothèque, ton suivi de lecture et les livres prêtés entre amis. BookHunter, gratuit sur l’App Store et Google Play.">
   <meta name="theme-color" content="#F5E6D3">
   <meta property="og:title" content="BookHunter : suivi de lecture">
   <meta property="og:description" content="Ta bibliothèque, ton suivi de lecture et les livres prêtés entre amis.">
@@ -48,20 +48,17 @@
     a.badge img { width: 250px; max-width: 78vw; height: auto; display: block;
       filter: drop-shadow(0 8px 14px rgba(62, 37, 20, 0.22)); }
     a.badge:active { transform: scale(0.97); }
+    .magasins { display: flex; flex-direction: column; align-items: center; }
+    a.appstore { display: block; line-height: 0; margin-bottom: 12px; border-radius: 12px; -webkit-tap-highlight-color: transparent; }
+    a.appstore img { height: 72px; width: auto; max-width: 78vw; display: block; }
+    .ios .secours, .android .appstore { display: none; }
+    footer small { display: block; max-width: 52ch; margin: 8px auto 0; font-size: 12px; line-height: 1.45; }
     a:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
     .gratuit { font-size: 15px; color: var(--encre-2); margin: 12px 0 0; }
     .secours { font-size: 14.5px; color: var(--encre-2); margin: 14px 0 0; }
     .secours a { color: var(--vert); font-weight: 700; display: inline-block; padding: 12px 4px; }
     .secours span { display: block; margin-bottom: -6px; }
-    .iphone b { line-height: 1.3; margin-bottom: 4px; }
 
-    .iphone { width: 100%; margin-top: 30px; padding: 16px 18px; border-radius: 16px;
-      border: 1.5px dashed var(--bord); background: rgba(250, 243, 224, 0.7); text-align: left;
-      display: flex; gap: 14px; align-items: center; }
-    .iphone svg { flex: none; width: 34px; height: 34px; color: var(--encre-2); }
-    .iphone b { display: block; font-size: 16px; color: var(--encre); }
-    .iphone span { display: block; font-size: 14.5px; color: var(--encre-2); line-height: 1.45; }
-    .iphone a { display: inline-flex; align-items: center; min-height: 44px; color: var(--vert); font-weight: 700; font-size: 15px; }
 
     .etagere { height: 46px; display: flex; align-items: flex-end; gap: 5px; padding: 0 16px; justify-content: center; overflow: hidden; }
     .etagere i { display: block; border-radius: 4px 4px 0 0; opacity: .9; }
@@ -70,7 +67,6 @@
     footer, footer a { color: #F5E6D3; }
 
     @media (prefers-reduced-motion: reduce) { a.badge { transition: none; } a.badge:active { transform: none; opacity: .85; } }
-    @media (prefers-contrast: more) { .iphone { border-style: solid; background: var(--page); } }
   </style>
 </head>
 <body>
@@ -81,33 +77,25 @@
     <p class="accroche" data-fr="Ta bibliothèque, ton suivi de lecture et les livres prêtés entre amis."
        data-en="Your library, your reading log, and books lent between friends.">Ta bibliothèque, ton suivi de lecture et les livres prêtés entre amis.</p>
 
-    <a class="badge" id="play" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter">
-      <img id="badge-img" src="google-play-fr.png" width="646" height="250" alt="Disponible sur Google Play">
-    </a>
-    <p class="gratuit" data-fr="Gratuit, sur téléphone et tablette Android." data-en="Free, on Android phones and tablets.">Gratuit, sur téléphone et tablette Android.</p>
+    <div class="magasins">
+      <a class="appstore" href="https://apps.apple.com/app/id6841142777"><img id="appstore-img" src="/assets/app-store-fr.svg" width="228" height="72" alt="Télécharger dans l’App Store"></a>
+      <a class="badge" id="play" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter">
+        <img id="badge-img" src="google-play-fr.png" width="646" height="250" alt="Disponible sur Google Play">
+      </a>
+    </div>
+    <p class="gratuit" data-fr="Gratuit, sur iPhone, iPad et Android." data-en="Free, on iPhone, iPad and Android.">Gratuit, sur iPhone, iPad et Android.</p>
     <p class="secours">
-      <span data-fr="Le bouton ne s’ouvre pas ?" data-en="The button doesn’t open?">Le bouton ne s’ouvre pas ?</span>
+      <span data-fr="Google Play ne s’ouvre pas ?" data-en="Google Play doesn’t open?">Google Play ne s’ouvre pas ?</span>
       <a id="web" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter"
          data-fr="Ouvrir la fiche dans le navigateur" data-en="Open the page in your browser">Ouvrir la fiche dans le navigateur</a>
     </p>
 
-    <div class="iphone">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
-        <rect x="6.5" y="2.5" width="11" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path>
-      </svg>
-      <div>
-        <b data-fr="Sur iPhone : bientôt, si vous le demandez" data-en="On iPhone: coming if you ask for it">Sur iPhone : bientôt, si vous le demandez</b>
-        <span data-fr="BookHunter arrivera sur l’App Store si assez de lectrices et de lecteurs le veulent."
-              data-en="BookHunter will come to the App Store if enough readers want it.">BookHunter arrivera sur l’App Store si assez de lectrices et de lecteurs le veulent.</span>
-        <a id="demande" href="mailto:ombelle@maxfabrics.com?subject=BookHunter%20sur%20iPhone&amp;body=Je%20veux%20BookHunter%20sur%20iPhone%20!"
-           data-fr="Je le veux sur iPhone" data-en="I want it on iPhone">Je le veux sur iPhone</a>
-      </div>
-    </div>
   </main>
 
   <div class="etagere" aria-hidden="true" id="etagere"></div>
   <div class="planche" aria-hidden="true"></div>
-  <footer>BookHunter · Ombelle, une marque MaxFabrics</footer>
+  <footer>BookHunter · Ombelle, une marque MaxFabrics
+    <small data-en="Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.">Apple, le logo Apple, iPhone et iPad sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.</small></footer>
 
   <script>
     (function () {
@@ -119,7 +107,12 @@
       var web = 'https://play.google.com/store/apps/details?id=' + PAQUET + '&referrer=' + referrer;
       document.getElementById('web').href = web;
       var bouton = document.getElementById('play');
+      // Le bon magasin selon l'appareil : App Store masqué sur Android, lien de secours Google Play masqué sur iPhone.
+      var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+        (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+      if (ios) document.documentElement.classList.add('ios');
       if (/android/i.test(navigator.userAgent)) {
+        document.documentElement.classList.add('android');
         // Ouvre directement l'appli Google Play, même depuis le navigateur intégré d'Instagram ; sinon, la page web.
         bouton.href = 'intent://details?id=' + PAQUET + '&referrer=' + referrer +
           '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(web) + ';end';
@@ -136,8 +129,9 @@
         var img = document.getElementById('badge-img');
         img.src = 'google-play-en.png';
         img.alt = 'Get it on Google Play';
-        document.getElementById('demande').href =
-          'mailto:ombelle@maxfabrics.com?subject=BookHunter%20on%20iPhone&body=I%20want%20BookHunter%20on%20iPhone!';
+        var pomme = document.getElementById('appstore-img');
+        pomme.src = '/assets/app-store-en.svg';
+        pomme.alt = 'Download on the App Store';
       }
 
       // Petite étagère de livres, aux couleurs de l'appli.
