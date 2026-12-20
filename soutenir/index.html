@@ -40,6 +40,11 @@
     .appli p { margin: 4px 0 12px; color: var(--encre2); }
     .badge { display: inline-block; line-height: 0; transition: transform 120ms ease-out; }
     .badge img { width: 200px; height: auto; display: block; }
+    .magasins { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .appstore { display: block; line-height: 0; border-radius: 10px; -webkit-tap-highlight-color: transparent; }
+    .appstore img { height: 56px; width: auto; display: block; }
+    .android .appstore { display: none; }
+    footer small { display: block; max-width: 52ch; margin: 8px auto 0; font-size: 12px; line-height: 1.45; }
     .liens a { color: var(--accent); font-weight: 700; display: inline-block; padding: 12px 16px 12px 0; }
     footer { text-align: center; font-size: 13.5px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); background: var(--encre); color: var(--fond); }
     @media (prefers-reduced-motion: reduce) { .don, .badge { transition: none; } .don:active, .badge:active { transform: none; opacity: .85; } }
@@ -59,11 +64,13 @@
     <section class="appli">
       <h2 data-en="Bifolio is already available">Bifolio est déjà disponible</h2>
       <p data-en="Read your own comics and books as two-page spreads, for free.">Lisez vos propres BD et livres en double page, gratuitement.</p>
-      <a class="badge" data-bouton data-paquet="com.maxfabrics.bifolio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bifolio"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" alt="Disponible sur Google Play"></a>
+      <div class="magasins"><a class="appstore" data-appstore="com.maxfabrics.bifolio" href="https://apps.apple.com/app/id6841689916"><img src="/assets/app-store-fr.svg" data-src-en="/assets/app-store-en.svg" width="228" height="72" alt="Télécharger dans l’App Store" data-alt-en="Download on the App Store"></a>
+        <a class="badge" data-bouton data-paquet="com.maxfabrics.bifolio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bifolio"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" alt="Disponible sur Google Play"></a></div>
       <p class="liens"><a href="/ombelle/telecharger/" data-en="All Ombelle apps">Toutes les applis Ombelle</a></p>
     </section>
   </main>
-  <footer>Ombelle, une marque MaxFabrics</footer>
+  <footer>Ombelle, une marque MaxFabrics
+    <small data-en="Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.">Apple, le logo Apple, iPhone et iPad sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.</small></footer>
   <script src="/assets/telecharger.js"></script>
 </body>
 </html>

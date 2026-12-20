@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Les applis Ombelle</title>
-  <meta name="description" content="Toutes les applis Ombelle, gratuites sur Google Play.">
+  <meta name="description" content="Toutes les applis Ombelle, gratuites sur Android, et sur iPhone pour trois d’entre elles.">
   <meta name="theme-color" content="#3F5E50">
   <meta property="og:title" content="Les applis Ombelle">
   <meta property="og:image" content="https://maxfabrics.com/ombelle/partage-1200x630.png">
@@ -31,6 +31,11 @@
       -webkit-tap-highlight-color: transparent; }
     a.badge img { width: 190px; height: auto; display: block; }
     a.badge:active { transform: scale(0.97); }
+    .magasins { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }
+    .magasins a.badge { margin-top: 0; }
+    a.appstore { display: block; line-height: 0; border-radius: 10px; -webkit-tap-highlight-color: transparent; }
+    a.appstore img { height: 56px; width: auto; display: block; }
+    .android .appstore { display: none; }
     a:focus-visible { outline: 3px solid var(--sauge); outline-offset: 3px; }
     .soutien { display: flex; gap: 12px; align-items: flex-start; }
     .soutien svg { flex: none; width: 24px; height: 24px; color: var(--sauge); margin-top: 2px; }
@@ -38,6 +43,7 @@
     .soutien span { display: block; font-size: 15px; color: var(--encre2); line-height: 1.4; }
     .soutien .liens a { color: var(--sauge); font-weight: 700; display: inline-block; padding: 12px 4px; margin-right: 16px; }
     footer { text-align: center; font-size: 13.5px; color: #F4F1EA; background: var(--sauge); padding: 14px 16px; }
+    footer small { display: block; max-width: 52ch; margin: 8px auto 0; font-size: 12px; line-height: 1.45; }
     @media (prefers-reduced-motion: reduce) { a.badge { transition: none; } a.badge:active { transform: none; opacity: .85; } }
   </style>
 </head>
@@ -45,7 +51,7 @@
   <header>
     <img src="/ombelle/ombelle.svg" alt="" width="64" height="64">
     <h1 data-en="Ombelle apps">Les applis Ombelle</h1>
-    <p class="lead" data-en="Free on Google Play. Made by a solo developer who reads every review.">Gratuites sur Google Play. Faites par un développeur seul, qui lit chaque avis.</p>
+    <p class="lead" data-en="Free on Android, and three of them on iPhone too. Made by a solo developer who reads every review.">Gratuites sur Android, et sur iPhone pour trois d’entre elles. Faites par un développeur seul, qui lit chaque avis.</p>
   </header>
   <main>
     <article class="carte soutien">
@@ -57,7 +63,8 @@
     <article class="carte">
       <a class="tete" href="/ombelle/bookhunter/telecharger/"><img src="/ombelle/bookhunter/telecharger/icone.png" alt="" width="72" height="72" loading="lazy">
         <span><b>BookHunter</b><span class="pitch" data-en="Your library, your reading log, and books lent between friends.">Ta bibliothèque, ton suivi de lecture et les livres prêtés entre amis.</span></span></a>
-      <a class="badge" data-bouton data-paquet="com.maxfabrics.bookhunter" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" loading="lazy" alt="Disponible sur Google Play"></a>
+      <div class="magasins"><a class="appstore" data-appstore="com.maxfabrics.bookhunter" href="https://apps.apple.com/app/id6841142777"><img loading="lazy" src="/assets/app-store-fr.svg" data-src-en="/assets/app-store-en.svg" width="228" height="72" alt="Télécharger dans l’App Store" data-alt-en="Download on the App Store"></a>
+        <a class="badge" data-bouton data-paquet="com.maxfabrics.bookhunter" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bookhunter"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" loading="lazy" alt="Disponible sur Google Play"></a></div>
     </article>
     <article class="carte">
       <a class="tete" href="/ombelle/leafhunter/telecharger/"><img src="/ombelle/leafhunter/telecharger/icone.png" alt="" width="72" height="72" loading="lazy">
@@ -72,7 +79,8 @@
     <article class="carte">
       <a class="tete" href="/ombelle/envelopio/telecharger/"><img src="/ombelle/envelopio/telecharger/icone.png" alt="" width="72" height="72" loading="lazy">
         <span><b>Envelopio</b><span class="pitch" data-en="Your budget in envelopes: split your income, log your spending, always know what&#x27;s left.">Ton budget par enveloppes : tu répartis ton revenu, tu notes tes dépenses, tu sais toujours ce qu&#x27;il te reste.</span></span></a>
-      <a class="badge" data-bouton data-paquet="com.maxfabrics.envelopio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.envelopio"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" loading="lazy" alt="Disponible sur Google Play"></a>
+      <div class="magasins"><a class="appstore" data-appstore="com.maxfabrics.envelopio" href="https://apps.apple.com/app/id6842399850"><img loading="lazy" src="/assets/app-store-fr.svg" data-src-en="/assets/app-store-en.svg" width="228" height="72" alt="Télécharger dans l’App Store" data-alt-en="Download on the App Store"></a>
+        <a class="badge" data-bouton data-paquet="com.maxfabrics.envelopio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.envelopio"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" loading="lazy" alt="Disponible sur Google Play"></a></div>
     </article>
     <article class="carte">
       <a class="tete" href="/ombelle/rythmea/telecharger/"><img src="/ombelle/rythmea/telecharger/icone.png" alt="" width="72" height="72" loading="lazy">
@@ -82,10 +90,12 @@
     <article class="carte">
       <a class="tete" href="/ombelle/bifolio/telecharger/"><img src="/ombelle/bifolio/telecharger/icone.png" alt="" width="72" height="72" loading="lazy">
         <span><b>Bifolio</b><span class="pitch" data-en="Read your comics and manga as two-page spreads, like a real book.">Lis tes BD et tes mangas en double page, comme dans un vrai livre.</span></span></a>
-      <a class="badge" data-bouton data-paquet="com.maxfabrics.bifolio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bifolio"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" loading="lazy" alt="Disponible sur Google Play"></a>
+      <div class="magasins"><a class="appstore" data-appstore="com.maxfabrics.bifolio" href="https://apps.apple.com/app/id6841689916"><img loading="lazy" src="/assets/app-store-fr.svg" data-src-en="/assets/app-store-en.svg" width="228" height="72" alt="Télécharger dans l’App Store" data-alt-en="Download on the App Store"></a>
+        <a class="badge" data-bouton data-paquet="com.maxfabrics.bifolio" href="https://play.google.com/store/apps/details?id=com.maxfabrics.bifolio"><img data-badge="/assets/" src="/assets/google-play-fr.png" width="646" height="250" loading="lazy" alt="Disponible sur Google Play"></a></div>
     </article>
   </main>
-  <footer>Ombelle, une marque MaxFabrics</footer>
+  <footer>Ombelle, une marque MaxFabrics
+    <small data-en="Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.">Apple, le logo Apple, iPhone et iPad sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc.</small></footer>
   <script src="/assets/telecharger.js"></script>
 </body>
 </html>
