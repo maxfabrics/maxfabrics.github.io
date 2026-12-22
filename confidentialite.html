@@ -38,7 +38,7 @@
   <main id="contenu" class="lecture">
     <div class="feuille">
     <h1>Politique de confidentialité</h1>
-    <p class="lead">Dernière mise à jour : 7 décembre 2026</p>
+    <p class="lead">Dernière mise à jour : 22 décembre 2026</p>
 
     <p>Cette politique s'applique à tous les jeux mobiles publiés par MaxFabrics sur Google Play
       (« nos jeux »). Elle explique quelles données sont traitées, pourquoi, et quels sont vos droits.</p>
@@ -114,7 +114,38 @@
       effacer la sauvegarde depuis les réglages du jeu (« Effacer la sauvegarde cloud »), ou supprimer vos données de
       jeu depuis l'application Google Play Jeux ou votre compte Google.</p>
 
-    <h2 id="classements">Classements en ligne (Better Than 99%)</h2>
+    <h2 id="quizarre">Quizarre, sur Android, iPhone et iPad</h2>
+    <p>Quizarre est la nouvelle version de Better Than 99% (décembre 2026) : les sections « Classements en ligne » et « Boîte à idées »
+      ci-dessous valent aussi pour Quizarre. Ce qui lui est propre :</p>
+    <ul>
+      <li>Aucun compte n'est obligatoire. Le jeu crée un compte de jeu technique, sans nom ni e-mail (Firebase Authentication).</li>
+      <li>Réponses aux questions : pour dire « trouvée par 78 joueurs sur 100 », le serveur compte, question par question, combien de
+        réponses sont justes ou fausses. Ces compteurs ne contiennent aucun identifiant de joueur.</li>
+      <li>Les jeux à manipuler (deux camps, équipes, loupe…) se jouent sur l'appareil : leurs scores ne sont pas envoyés.</li>
+      <li>Aucune caméra, aucun micro, aucune position précise. Vous choisissez votre photo de profil vous-même ; elle n'est
+        montrée aux autres joueurs que si vous le demandez, après la vérification décrite plus bas.</li>
+    </ul>
+    <p id="quizarre-iphone">Sur iPhone et iPad :</p>
+    <ul>
+      <li>« Continuer avec Apple » (facultatif) : Firebase Authentication reçoit l'identifiant fourni par Apple et votre adresse
+        e-mail, ou l'adresse de relais si vous choisissez de masquer la vôtre.</li>
+      <li>Sauvegarde et succès : Game Center et votre espace iCloud, gérés par Apple, à la place de Google Play Jeux.</li>
+      <li>Achats : par l'App Store ; nous ne voyons jamais votre moyen de paiement.</li>
+      <li>Publicité (Google AdMob) : l'appareil vous demande d'abord si le jeu peut suivre votre activité. Si vous refusez,
+        l'identifiant publicitaire n'est pas lu et les annonces ne sont pas personnalisées avec lui. Ce choix se change dans Réglages &gt;
+        Confidentialité et sécurité &gt; Suivi.</li>
+      <li>Notifications : acheminées par Apple et par Firebase Cloud Messaging, seulement si vous les acceptez.</li>
+    </ul>
+    <p>Supprimer votre compte et vos données : dans le jeu, Réglages &gt; Supprimer mon compte, ou depuis
+      <a href="better-than-99-supprimer-mon-compte.html">cette page</a>.</p>
+    <p lang="en" id="quizarre-en"><strong>Quizarre, in short (English).</strong> No account is required. The game creates a technical player ID (Firebase
+      Authentication). If you choose to sign in (Apple, Google or email), we store your email address only to sign you in. Your nickname, bio and
+      public photo are optional; before they are shown to other players they are checked automatically by AI models run for us by Cloudflare
+      (Workers AI), our processor, and they can be reported and removed. Scores and game replays are stored on Cloudflare in the EU. Answer
+      statistics are anonymous counters. Ads are served by Google AdMob; on iPhone and iPad, tracking happens only if you allow it. You can delete your
+      account and data in Settings &gt; Delete my account. Contact: contact@maxfabrics.com.</p>
+
+    <h2 id="classements">Classements en ligne (Better Than 99% et Quizarre)</h2>
     <p>Better Than 99% vérifie chaque tentative sur notre serveur : chaque score des classements est recalculé. Le jeu
       crée pour cela un compte de jeu sans nom ni adresse e-mail : un identifiant technique Firebase Authentication
       (anonyme, puis lié à votre profil Google Play Jeux pour que vous retrouviez vos scores sur un autre appareil) et
