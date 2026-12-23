@@ -1,0 +1,985 @@
+{
+ "annee": 2026,
+ "regle": "France 70 ans (100 si mort pour la France) ; États-Unis par Project Gutenberg, édition de 1930 ou avant pour Wikisource ; Wolne Lektury libre par licence. v3 : Gutenberg au texte seul quand seul l'illustrateur est protégé ; Aozora Bunko, personnes mortes en 1945 ou avant ; Global Digital Library en CC BY ou BY-SA ; sagas médiévales",
+ "sources": [
+  "Project Gutenberg",
+  "Wikisource",
+  "Wolne Lektury",
+  "Aozora Bunko",
+  "Global Digital Library",
+  "Icelandic Saga Database"
+ ],
+ "catalogues": {
+  "pt": {
+   "nom": "Project Gutenberg",
+   "sansIllustrations": true,
+   "transformation": "sans-images",
+   "licence": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html) ; texte seul",
+   "epub": "https://gutenberg.pglaf.org/cache/epub/{k}/pg{k}.epub",
+   "miroirs": [
+    "https://www.gutenberg.org/cache/epub/{k}/pg{k}.epub"
+   ],
+   "page": "https://www.gutenberg.org/ebooks/{k}"
+  },
+  "az": {
+   "nom": "Aozora Bunko",
+   "transformation": "aozora",
+   "licence": "Domaine public ; fichier d'Aozora Bunko (青空文庫), https://www.aozora.gr.jp/guide/kijyunn.html",
+   "epub": "https://www.aozora.gr.jp/cards/{b}",
+   "page": "https://www.aozora.gr.jp/cards/{b}"
+  },
+  "gd": {
+   "nom": "Global Digital Library",
+   "licence": "Licence Creative Commons BY (https://creativecommons.org/licenses/by/4.0/) ; auteurs et illustrateurs crédités dans le livre",
+   "epub": "https://content.digitallibrary.io/{b}",
+   "page": "https://digitallibrary.io/",
+   "miroirs": [
+    "https://content.digitallibrary.io/{b}",
+    "https://content.digitallibrary.io/{b}"
+   ]
+  },
+  "sg": {
+   "nom": "Icelandic Saga Database",
+   "licence": "Domaine public (https://sagadb.org/)",
+   "epub": "https://sagadb.org/files/epub/{k}.is.epub",
+   "page": "https://sagadb.org/{k}.is"
+  },
+  "ia": {
+   "nom": "Bifolio",
+   "transformation": "traduction-ia",
+   "licence": "Original du domaine public ; traduction faite par une intelligence artificielle pour Bifolio",
+   "epub": "https://bifolio-livres.max-fabrics-support.workers.dev/ia/{k}.epub"
+  }
+ },
+ "langues": [
+  {
+   "langue": "en",
+   "oeuvres": 37771,
+   "versions": 40329,
+   "nom": "English"
+  },
+  {
+   "langue": "de",
+   "oeuvres": 18307,
+   "versions": 18437,
+   "nom": "German"
+  },
+  {
+   "langue": "fr",
+   "oeuvres": 8520,
+   "versions": 9238,
+   "nom": "French"
+  },
+  {
+   "langue": "ja",
+   "oeuvres": 7632,
+   "versions": 7833,
+   "nom": "Japanese"
+  },
+  {
+   "langue": "pl",
+   "oeuvres": 2999,
+   "versions": 3078
+  },
+  {
+   "langue": "fi",
+   "oeuvres": 2858,
+   "versions": 2890
+  },
+  {
+   "langue": "ru",
+   "oeuvres": 2398,
+   "versions": 2406,
+   "nom": "Russian"
+  },
+  {
+   "langue": "es",
+   "oeuvres": 1583,
+   "versions": 1684
+  },
+  {
+   "langue": "it",
+   "oeuvres": 1535,
+   "versions": 1584,
+   "nom": "Italian"
+  },
+  {
+   "langue": "cs",
+   "oeuvres": 1014,
+   "versions": 1015
+  },
+  {
+   "langue": "nl",
+   "oeuvres": 748,
+   "versions": 778
+  },
+  {
+   "langue": "pt",
+   "oeuvres": 662,
+   "versions": 703
+  },
+  {
+   "langue": "hu",
+   "oeuvres": 683,
+   "versions": 693
+  },
+  {
+   "langue": "sv",
+   "oeuvres": 656,
+   "versions": 660
+  },
+  {
+   "langue": "ne",
+   "oeuvres": 354,
+   "versions": 369,
+   "nom": "नेपाली"
+  },
+  {
+   "langue": "zh",
+   "oeuvres": 392,
+   "versions": 412,
+   "nom": "Chinese"
+  },
+  {
+   "langue": "thl",
+   "oeuvres": 194,
+   "versions": 196,
+   "nom": "Dangaura Tharu"
+  },
+  {
+   "langue": "la",
+   "oeuvres": 355,
+   "versions": 356
+  },
+  {
+   "langue": "id",
+   "oeuvres": 305,
+   "versions": 309,
+   "nom": "bahasa Indonesia"
+  },
+  {
+   "langue": "km",
+   "oeuvres": 167,
+   "versions": 228,
+   "nom": "ភាសាខ្មែរ"
+  },
+  {
+   "langue": "bho",
+   "oeuvres": 197,
+   "versions": 199,
+   "nom": "Bhojpuri"
+  },
+  {
+   "langue": "gom",
+   "oeuvres": 242,
+   "versions": 247,
+   "nom": "Goan Konkani"
+  },
+  {
+   "langue": "el",
+   "oeuvres": 222,
+   "versions": 229
+  },
+  {
+   "langue": "he",
+   "oeuvres": 221,
+   "versions": 221
+  },
+  {
+   "langue": "dty",
+   "oeuvres": 205,
+   "versions": 211,
+   "nom": "Dotyali"
+  },
+  {
+   "langue": "awa",
+   "oeuvres": 192,
+   "versions": 196,
+   "nom": "Awadhi"
+  },
+  {
+   "langue": "ceb",
+   "oeuvres": 196,
+   "versions": 199,
+   "nom": "Cebuano"
+  },
+  {
+   "langue": "kak",
+   "oeuvres": 194,
+   "versions": 199,
+   "nom": "Kalanguya"
+  },
+  {
+   "langue": "ha",
+   "oeuvres": 193,
+   "versions": 193,
+   "nom": "Hausa"
+  },
+  {
+   "langue": "mai",
+   "oeuvres": 190,
+   "versions": 191,
+   "nom": "Maithili"
+  },
+  {
+   "langue": "new",
+   "oeuvres": 175,
+   "versions": 180,
+   "nom": "Newari"
+  },
+  {
+   "langue": "da",
+   "oeuvres": 165,
+   "versions": 167,
+   "nom": "Danish"
+  },
+  {
+   "langue": "ur",
+   "oeuvres": 143,
+   "versions": 150,
+   "nom": "Urdu"
+  },
+  {
+   "langue": "ca",
+   "oeuvres": 153,
+   "versions": 154
+  },
+  {
+   "langue": "vi",
+   "oeuvres": 142,
+   "versions": 144,
+   "nom": "Vietnamese/Tiếng Việt"
+  },
+  {
+   "langue": "bg",
+   "oeuvres": 127,
+   "versions": 131
+  },
+  {
+   "langue": "uk",
+   "oeuvres": 128,
+   "versions": 129,
+   "nom": "Ukrainian"
+  },
+  {
+   "langue": "hi",
+   "oeuvres": 95,
+   "versions": 96,
+   "nom": "हिंदी"
+  },
+  {
+   "langue": "bn",
+   "oeuvres": 120,
+   "versions": 123,
+   "nom": "বাঙালি"
+  },
+  {
+   "langue": "taj",
+   "oeuvres": 109,
+   "versions": 114,
+   "nom": "Tamang"
+  },
+  {
+   "langue": "uz",
+   "oeuvres": 114,
+   "versions": 114,
+   "nom": "Uzbek"
+  },
+  {
+   "langue": "fa",
+   "oeuvres": 106,
+   "versions": 106,
+   "nom": "Farsi"
+  },
+  {
+   "langue": "tet",
+   "oeuvres": 99,
+   "versions": 99,
+   "nom": "Timor"
+  },
+  {
+   "langue": "dz",
+   "oeuvres": 98,
+   "versions": 98,
+   "nom": "Dzongkha"
+  },
+  {
+   "langue": "cja",
+   "oeuvres": 62,
+   "versions": 96,
+   "nom": "Cham"
+  },
+  {
+   "langue": "ede",
+   "oeuvres": 95,
+   "versions": 95,
+   "nom": "Ede"
+  },
+  {
+   "langue": "ps",
+   "oeuvres": 87,
+   "versions": 88,
+   "nom": "Pashto"
+  },
+  {
+   "langue": "az",
+   "oeuvres": 81,
+   "versions": 81,
+   "nom": "Azerbaijani"
+  },
+  {
+   "langue": "ro",
+   "oeuvres": 76,
+   "versions": 76
+  },
+  {
+   "langue": "ti",
+   "oeuvres": 46,
+   "versions": 74,
+   "nom": "Tigrinya"
+  },
+  {
+   "langue": "bdq",
+   "oeuvres": 72,
+   "versions": 73,
+   "nom": "Bahnar"
+  },
+  {
+   "langue": "mnn",
+   "oeuvres": 72,
+   "versions": 73,
+   "nom": "Mnong"
+  },
+  {
+   "langue": "hmn",
+   "oeuvres": 70,
+   "versions": 70,
+   "nom": "Mong"
+  },
+  {
+   "langue": "jra",
+   "oeuvres": 68,
+   "versions": 69,
+   "nom": "Jrai"
+  },
+  {
+   "langue": "mr",
+   "oeuvres": 56,
+   "versions": 56,
+   "nom": "मराठी"
+  },
+  {
+   "langue": "ny",
+   "oeuvres": 66,
+   "versions": 66,
+   "nom": "Nyanja"
+  },
+  {
+   "langue": "wal",
+   "oeuvres": 66,
+   "versions": 66,
+   "nom": "Wolaytta"
+  },
+  {
+   "langue": "tum",
+   "oeuvres": 62,
+   "versions": 63,
+   "nom": "Tumbuka"
+  },
+  {
+   "langue": "brh",
+   "oeuvres": 43,
+   "versions": 59,
+   "nom": "Brahui"
+  },
+  {
+   "langue": "bcc",
+   "oeuvres": 43,
+   "versions": 59,
+   "nom": "Southern Balochi"
+  },
+  {
+   "langue": "dyu",
+   "oeuvres": 55,
+   "versions": 57,
+   "nom": "Dioula"
+  },
+  {
+   "langue": "pbu",
+   "oeuvres": 37,
+   "versions": 57,
+   "nom": "Northern Pashto"
+  },
+  {
+   "langue": "pbt",
+   "oeuvres": 41,
+   "versions": 57,
+   "nom": "Southern Pashto"
+  },
+  {
+   "langue": "sl",
+   "oeuvres": 53,
+   "versions": 54
+  },
+  {
+   "langue": "rw",
+   "oeuvres": 54,
+   "versions": 54,
+   "nom": "Kinyarwanda"
+  },
+  {
+   "langue": "eo",
+   "oeuvres": 51,
+   "versions": 51
+  },
+  {
+   "langue": "nsp",
+   "oeuvres": 46,
+   "versions": 48,
+   "nom": "Nepali Sign Language"
+  },
+  {
+   "langue": "is",
+   "oeuvres": 47,
+   "versions": 47
+  },
+  {
+   "langue": "no",
+   "oeuvres": 45,
+   "versions": 46,
+   "nom": "Norwegian"
+  },
+  {
+   "langue": "af",
+   "oeuvres": 41,
+   "versions": 41,
+   "nom": "Afrikaans"
+  },
+  {
+   "langue": "cak",
+   "oeuvres": 34,
+   "versions": 35,
+   "nom": "Kaqchikel"
+  },
+  {
+   "langue": "st",
+   "oeuvres": 34,
+   "versions": 34,
+   "nom": "Sesotho"
+  },
+  {
+   "langue": "hr",
+   "oeuvres": 33,
+   "versions": 33,
+   "nom": "Croatian"
+  },
+  {
+   "langue": "ko",
+   "oeuvres": 31,
+   "versions": 32,
+   "nom": "Korean"
+  },
+  {
+   "langue": "enq",
+   "oeuvres": 32,
+   "versions": 32,
+   "nom": "Enga"
+  },
+  {
+   "langue": "tpi",
+   "oeuvres": 32,
+   "versions": 32,
+   "nom": "Tok Pisin"
+  },
+  {
+   "langue": "bci",
+   "oeuvres": 30,
+   "versions": 30,
+   "nom": "Baoulé"
+  },
+  {
+   "langue": "ho",
+   "oeuvres": 30,
+   "versions": 30,
+   "nom": "Hiri Motu"
+  },
+  {
+   "langue": "bur",
+   "oeuvres": 29,
+   "versions": 29,
+   "nom": "မြန်မာ"
+  },
+  {
+   "langue": "ada",
+   "oeuvres": 28,
+   "versions": 28,
+   "nom": "Dangme"
+  },
+  {
+   "langue": "nso",
+   "oeuvres": 29,
+   "versions": 29,
+   "nom": "Pedi"
+  },
+  {
+   "langue": "ss",
+   "oeuvres": 29,
+   "versions": 29,
+   "nom": "siSwati"
+  },
+  {
+   "langue": "nr",
+   "oeuvres": 27,
+   "versions": 27,
+   "nom": "isiNdebele seSewula"
+  },
+  {
+   "langue": "tl",
+   "oeuvres": 26,
+   "versions": 26
+  },
+  {
+   "langue": "ban",
+   "oeuvres": 23,
+   "versions": 23,
+   "nom": "Balinese"
+  },
+  {
+   "langue": "zu",
+   "oeuvres": 11,
+   "versions": 13,
+   "nom": "isiZulu"
+  },
+  {
+   "langue": "fy",
+   "oeuvres": 20,
+   "versions": 20
+  },
+  {
+   "langue": "ff",
+   "oeuvres": 20,
+   "versions": 20,
+   "nom": "Pulaar"
+  },
+  {
+   "langue": "wo",
+   "oeuvres": 20,
+   "versions": 20,
+   "nom": "Wolof"
+  },
+  {
+   "langue": "sr",
+   "oeuvres": 19,
+   "versions": 19
+  },
+  {
+   "langue": "xsm",
+   "oeuvres": 18,
+   "versions": 19,
+   "nom": "Kasem"
+  },
+  {
+   "langue": "srr",
+   "oeuvres": 19,
+   "versions": 19,
+   "nom": "Seereer"
+  },
+  {
+   "langue": "grt",
+   "oeuvres": 18,
+   "versions": 18,
+   "nom": "Garo"
+  },
+  {
+   "langue": "rki",
+   "oeuvres": 18,
+   "versions": 18,
+   "nom": "Marma"
+  },
+  {
+   "langue": "trp",
+   "oeuvres": 18,
+   "versions": 18,
+   "nom": "Tripura"
+  },
+  {
+   "langue": "ka",
+   "oeuvres": 17,
+   "versions": 17,
+   "nom": "ქართული"
+  },
+  {
+   "langue": "ccp",
+   "oeuvres": 17,
+   "versions": 17,
+   "nom": "Chakma"
+  },
+  {
+   "langue": "ee",
+   "oeuvres": 17,
+   "versions": 17,
+   "nom": "Ewe"
+  },
+  {
+   "langue": "am",
+   "oeuvres": 16,
+   "versions": 16,
+   "nom": "Amharic"
+  },
+  {
+   "langue": "ksw",
+   "oeuvres": 15,
+   "versions": 16,
+   "nom": "S'gaw Karen"
+  },
+  {
+   "langue": "sck",
+   "oeuvres": 15,
+   "versions": 15,
+   "nom": "Sadri"
+  },
+  {
+   "langue": "su",
+   "oeuvres": 14,
+   "versions": 14,
+   "nom": "Sundanese"
+  },
+  {
+   "langue": "cy",
+   "oeuvres": 11,
+   "versions": 11
+  },
+  {
+   "langue": "nij",
+   "oeuvres": 10,
+   "versions": 10,
+   "nom": "Dayak Ngaju"
+  },
+  {
+   "langue": "guz",
+   "oeuvres": 9,
+   "versions": 9,
+   "nom": "Gusii"
+  },
+  {
+   "langue": "xxm",
+   "oeuvres": 9,
+   "versions": 9,
+   "nom": "Melayu Manado"
+  },
+  {
+   "langue": "bxk",
+   "oeuvres": 8,
+   "versions": 8,
+   "nom": "Bukusu"
+  },
+  {
+   "langue": "mhy",
+   "oeuvres": 8,
+   "versions": 8,
+   "nom": "Dayak Maanyan"
+  },
+  {
+   "langue": "kam",
+   "oeuvres": 8,
+   "versions": 8,
+   "nom": "Kamba"
+  },
+  {
+   "langue": "ln",
+   "oeuvres": 8,
+   "versions": 8,
+   "nom": "Lingala"
+  },
+  {
+   "langue": "tn",
+   "oeuvres": 8,
+   "versions": 8,
+   "nom": "Setswana"
+  },
+  {
+   "langue": "sn",
+   "oeuvres": 8,
+   "versions": 8,
+   "nom": "Shona"
+  },
+  {
+   "langue": "ve",
+   "oeuvres": 8,
+   "versions": 8,
+   "nom": "Tshivenḓa"
+  },
+  {
+   "langue": "lwg",
+   "oeuvres": 8,
+   "versions": 8,
+   "nom": "Wanga"
+  },
+  {
+   "langue": "ta",
+   "oeuvres": 7,
+   "versions": 7
+  },
+  {
+   "langue": "ga",
+   "oeuvres": 5,
+   "versions": 5
+  },
+  {
+   "langue": "bjn",
+   "oeuvres": 5,
+   "versions": 5,
+   "nom": "Banjar"
+  },
+  {
+   "langue": "fat",
+   "oeuvres": 5,
+   "versions": 5,
+   "nom": "Fante"
+  },
+  {
+   "langue": "mqy",
+   "oeuvres": 5,
+   "versions": 5,
+   "nom": "Manggarai"
+  },
+  {
+   "langue": "bbc",
+   "oeuvres": 4,
+   "versions": 4,
+   "nom": "Batak Toba"
+  },
+  {
+   "langue": "mak",
+   "oeuvres": 4,
+   "versions": 4,
+   "nom": "Makassar"
+  },
+  {
+   "langue": "myk",
+   "oeuvres": 3,
+   "versions": 4,
+   "nom": "Mamara Senoufo"
+  },
+  {
+   "langue": "sas",
+   "oeuvres": 4,
+   "versions": 4,
+   "nom": "Sasak language"
+  },
+  {
+   "langue": "snk",
+   "oeuvres": 4,
+   "versions": 4,
+   "nom": "Soninke"
+  },
+  {
+   "langue": "gl",
+   "oeuvres": 3,
+   "versions": 3
+  },
+  {
+   "langue": "tr",
+   "oeuvres": 3,
+   "versions": 3
+  },
+  {
+   "langue": "gaa",
+   "oeuvres": 3,
+   "versions": 3,
+   "nom": "Ga"
+  },
+  {
+   "langue": "ptu",
+   "oeuvres": 3,
+   "versions": 3,
+   "nom": "Mee"
+  },
+  {
+   "langue": "gla",
+   "oeuvres": 2,
+   "versions": 2
+  },
+  {
+   "langue": "abi",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Abidji"
+  },
+  {
+   "langue": "ace",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Acehnese"
+  },
+  {
+   "langue": "bcl",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Central Bikol"
+  },
+  {
+   "langue": "dag",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Dagbani"
+  },
+  {
+   "langue": "lon",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Malawi Lomwe"
+  },
+  {
+   "langue": "mlq",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Malinké"
+  },
+  {
+   "langue": "om",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Oromo"
+  },
+  {
+   "langue": "tnw",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Tonsawang"
+  },
+  {
+   "langue": "yao",
+   "oeuvres": 2,
+   "versions": 2,
+   "nom": "Yao"
+  },
+  {
+   "langue": "myn",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "oc",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "nah",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "mi",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "enm",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "arp",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "rmq",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "oji",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "et",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "sco",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "bo",
+   "oeuvres": 1,
+   "versions": 1
+  },
+  {
+   "langue": "any",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Agni"
+  },
+  {
+   "langue": "ak",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Akan"
+  },
+  {
+   "langue": "aik",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Akyé"
+  },
+  {
+   "langue": "bet",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Bété"
+  },
+  {
+   "langue": "cr",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Cree"
+  },
+  {
+   "langue": "gjn",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Gonja"
+  },
+  {
+   "langue": "kzc",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Koulango"
+  },
+  {
+   "langue": "xmm",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Melayu Manado"
+  },
+  {
+   "langue": "nzi",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Nzema"
+  },
+  {
+   "langue": "sen",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Sénoufo"
+  },
+  {
+   "langue": "neb",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Toura"
+  },
+  {
+   "langue": "woc",
+   "oeuvres": 1,
+   "versions": 1,
+   "nom": "Yacouba"
+  }
+ ]
+}
