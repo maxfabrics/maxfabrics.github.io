@@ -1,0 +1,2817 @@
+{
+ "version": 1,
+ "checkedOn": "2026-12-27",
+ "rule": "Chaque titre est libre en France (toute personne dont le travail figure dans le fichier, morte depuis plus de 70 ans, 100 ans si « mort pour la France ») et aux États-Unis (publié en 1930 ou avant). Le filtre est rejoué à chaque lancement avec l'année du téléphone.",
+ "titles": [
+  {
+   "id": "verne-vingt-mille-lieues-sous-les-mers",
+   "title": "Vingt mille lieues sous les mers",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Jules Verne",
+     "role": "author",
+     "deathYear": 1905
+    },
+    {
+     "name": "Alphonse de Neuville",
+     "role": "illustrator",
+     "deathYear": 1885
+    },
+    {
+     "name": "Édouard Riou",
+     "role": "illustrator",
+     "deathYear": 1900
+    },
+    {
+     "name": "Henri Théophile Hildibrand",
+     "role": "illustrator",
+     "deathYear": 1897
+    }
+   ],
+   "firstPublished": 1870,
+   "genres": [
+    "aventure",
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/54873",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/54873/pg54873-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/54873/pg54873.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/54873/pg54873-images.html",
+     "https://www.wikidata.org/wiki/Q183565",
+     "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers",
+     "https://fr.wikipedia.org/wiki/Alphonse_de_Neuville",
+     "https://fr.wikipedia.org/wiki/%C3%89douard_Riou",
+     "https://www.wikidata.org/wiki/Q3132072"
+    ],
+    "note": "Édition Hetzel illustrée : « 111 dessins par de Neuville et Riou gravés par Hildibrand » (page de titre, graveur compté) et vignette « Astronomie » de la collection Hetzel (marque d'éditeur) ; roman paru en 1869-1870 (Wikipédia) ; 229 images, gros fichier (30 Mo). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/54873/pg54873-images-3.epub",
+     "https://www.gutenberg.org/ebooks/54873"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "verne-le-tour-du-monde-en-quatre-vingts-jours",
+   "title": "Le Tour du monde en quatre-vingts jours",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Jules Verne",
+     "role": "author",
+     "deathYear": 1905
+    }
+   ],
+   "firstPublished": 1873,
+   "genres": [
+    "aventure",
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/800",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/800/pg800-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/800/pg800.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/800/pg800-images.html",
+     "https://www.wikidata.org/wiki/Q1219561",
+     "https://fr.wikipedia.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours"
+    ],
+    "note": "Feuilleton de 1872 (Wikidata), texte de l'édition en volume de 1873 (page de titre de la source). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/800/pg800-images-3.epub",
+     "https://www.gutenberg.org/ebooks/800"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "hugo-notre-dame-de-paris",
+   "title": "Notre-Dame de Paris",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Victor Hugo",
+     "role": "author",
+     "deathYear": 1885
+    }
+   ],
+   "firstPublished": 1832,
+   "workYear": 1831,
+   "genres": [
+    "roman",
+    "histoire"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/19657",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/19657/pg19657-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/19657/pg19657.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/19657/pg19657-images.html",
+     "https://www.wikidata.org/wiki/Q191380",
+     "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris_(roman)"
+    ],
+    "note": "Roman paru en 1831 ; texte de l'édition définitive de 1832 (préface et note de Hugo lues dans la source). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/19657/pg19657-images-3.epub",
+     "https://www.gutenberg.org/ebooks/19657"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "flaubert-madame-bovary",
+   "title": "Madame Bovary",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Gustave Flaubert",
+     "role": "author",
+     "deathYear": 1880
+    }
+   ],
+   "firstPublished": 1857,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/14155",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/14155/pg14155-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/14155/pg14155.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/14155/pg14155-images.html",
+     "https://www.wikidata.org/wiki/Q193417",
+     "https://fr.wikipedia.org/wiki/Madame_Bovary"
+    ],
+    "note": "Roman paru en volume en 1857 ; dédicaces de Flaubert seules en préliminaires. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/14155/pg14155-images-3.epub",
+     "https://www.gutenberg.org/ebooks/14155"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "zola-germinal",
+   "title": "Germinal",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Émile Zola",
+     "role": "author",
+     "deathYear": 1902
+    },
+    {
+     "name": "Jules Férat",
+     "role": "coverArtist",
+     "deathYear": 1906
+    }
+   ],
+   "firstPublished": 1885,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/5711",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/5711/pg5711-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/5711/pg5711.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/5711/pg5711-images.html",
+     "https://www.wikidata.org/wiki/Q137869",
+     "https://fr.wikipedia.org/wiki/Germinal_(roman)"
+    ],
+    "note": "Roman paru en 1885 ; texte établi d'après les images de Gallica (note de la source). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/5711/pg5711-images-3.epub",
+     "https://www.gutenberg.org/ebooks/5711"
+    ]
+   },
+   "miroir": true,
+   "coverAsset": "assets/classics/couvertures/zola-germinal.jpg"
+  },
+  {
+   "id": "stendhal-le-rouge-et-le-noir",
+   "title": "Le Rouge et le Noir",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Stendhal",
+     "role": "author",
+     "deathYear": 1842
+    }
+   ],
+   "firstPublished": 1830,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/798",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/798/pg798-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/798/pg798.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/798/pg798-images.html",
+     "https://www.wikidata.org/wiki/Q192649",
+     "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+    ],
+    "note": "Roman paru en 1830, sans préliminaires ajoutés. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/798/pg798-images-3.epub",
+     "https://www.gutenberg.org/ebooks/798"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "alain-fournier-le-grand-meaulnes",
+   "title": "Le Grand Meaulnes",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Alain-Fournier",
+     "role": "author",
+     "deathYear": 1914,
+     "mortPourLaFrance": true
+    }
+   ],
+   "firstPublished": 1913,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/5781",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/5781/pg5781-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/5781/pg5781.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/5781/pg5781-images.html",
+     "https://www.wikidata.org/wiki/Q1198839",
+     "https://fr.wikipedia.org/wiki/Le_Grand_Meaulnes",
+     "https://fr.wikipedia.org/wiki/Alain-Fournier"
+    ],
+    "note": "Édition Émile-Paul de 1913 (page de titre). Auteur mort au combat le 22/09/1914 : compté « mort pour la France » (art. L123-10 CPI, 100 ans), libre en France depuis 2015. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/5781/pg5781-images-3.epub",
+     "https://www.gutenberg.org/ebooks/5781"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "leblanc-arsene-lupin-gentleman-cambrioleur",
+   "title": "Arsène Lupin, gentleman-cambrioleur",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Maurice Leblanc",
+     "role": "author",
+     "deathYear": 1941
+    },
+    {
+     "name": "Jules Claretie",
+     "role": "preface",
+     "deathYear": 1913
+    },
+    {
+     "name": "Henri Goussé",
+     "role": "coverArtist",
+     "deathYear": 1914
+    }
+   ],
+   "firstPublished": 1907,
+   "genres": [
+    "policier",
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/32854",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/32854/pg32854-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/32854/pg32854.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/32854/pg32854-images.html",
+     "https://www.wikidata.org/wiki/Q82442",
+     "https://fr.wikipedia.org/wiki/Ars%C3%A8ne_Lupin%2C_gentleman-cambrioleur",
+     "https://fr.wikipedia.org/wiki/Jules_Claretie"
+    ],
+    "note": "Édition Pierre Lafitte de 1907 avec la préface de Jules Claretie (note du transcripteur et page de titre). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/32854/pg32854-images-3.epub",
+     "https://www.gutenberg.org/ebooks/32854"
+    ]
+   },
+   "miroir": true,
+   "coverAsset": "assets/classics/couvertures/leblanc-arsene-lupin-gentleman-cambrioleur.jpg"
+  },
+  {
+   "id": "voltaire-candide",
+   "title": "Candide, ou l'Optimisme",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Voltaire",
+     "role": "author",
+     "deathYear": 1778
+    },
+    {
+     "name": "Adrien-Jean-Quentin Beuchot",
+     "role": "editor",
+     "deathYear": 1851
+    }
+   ],
+   "firstPublished": 1829,
+   "workYear": 1759,
+   "genres": [
+    "roman",
+    "idees"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/4650",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/4650/pg4650-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/4650/pg4650.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/4650/pg4650-images.html",
+     "https://www.wikidata.org/wiki/Q215894",
+     "https://fr.wikipedia.org/wiki/Candide",
+     "https://www.wikidata.org/wiki/Q2825095"
+    ],
+    "note": "Conte paru en 1759 ; texte du tome XXXIII des Œuvres de Voltaire (Lefèvre, 1829) avec préfaces et notes de Beuchot (page de titre de la source). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/4650/pg4650-images-3.epub",
+     "https://www.gutenberg.org/ebooks/4650"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "rostand-cyrano-de-bergerac",
+   "title": "Cyrano de Bergerac",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Edmond Rostand",
+     "role": "author",
+     "deathYear": 1918
+    }
+   ],
+   "firstPublished": 1897,
+   "genres": [
+    "theatre"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/1256",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/1256/pg1256-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/1256/pg1256.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/1256/pg1256-images.html",
+     "https://www.wikidata.org/wiki/Q1048916",
+     "https://fr.wikipedia.org/wiki/Cyrano_de_Bergerac_(Rostand)"
+    ],
+    "note": "Pièce créée le 28/12/1897 (page de titre et Wikipédia), dédicace de Rostand à Coquelin. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/1256/pg1256-images-3.epub",
+     "https://www.gutenberg.org/ebooks/1256"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "proust-du-cote-de-chez-swann",
+   "title": "Du côté de chez Swann",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Marcel Proust",
+     "role": "author",
+     "deathYear": 1922
+    }
+   ],
+   "firstPublished": 1913,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/2650",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/2650/pg2650-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/2650/pg2650.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/2650/pg2650-images.html",
+     "https://www.wikidata.org/wiki/Q2700307",
+     "https://fr.wikipedia.org/wiki/Du_c%C3%B4t%C3%A9_de_chez_Swann"
+    ],
+    "note": "Premier tome d'À la recherche du temps perdu, paru en 1913 ; dédicace de Proust seule. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/2650/pg2650-images-3.epub",
+     "https://www.gutenberg.org/ebooks/2650"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "apollinaire-alcools",
+   "title": "Alcools",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Guillaume Apollinaire",
+     "role": "author",
+     "deathYear": 1918,
+     "mortPourLaFrance": true
+    }
+   ],
+   "firstPublished": 1913,
+   "genres": [
+    "poesie"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/15462",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/15462/pg15462-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/15462/pg15462.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/15462/pg15462-images.html",
+     "https://www.wikidata.org/wiki/Q2717133",
+     "https://fr.wikipedia.org/wiki/Guillaume_Apollinaire"
+    ],
+    "note": "Recueil paru en 1913. Apollinaire, mort en 1918, a été déclaré « mort pour la France » (Wikipédia) : 100 ans (art. L123-10 CPI), libre en France depuis 2019. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/15462/pg15462-images-3.epub",
+     "https://www.gutenberg.org/ebooks/15462"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "maupassant-une-vie",
+   "title": "Une vie",
+   "language": "fr",
+   "contributors": [
+    {
+     "name": "Guy de Maupassant",
+     "role": "author",
+     "deathYear": 1893
+    }
+   ],
+   "firstPublished": 1883,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/17457",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/17457/pg17457-images-3.epub",
+   "mirrorUrls": [],
+   "verification": {
+    "checkedOn": "2026-12-27",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/17457/pg17457-images-3.epub",
+     "https://www.gutenberg.org/ebooks/17457"
+    ],
+    "note": "Premier classique ajouté par le serveur, sans mise à jour de l'appli (27/12/2026). EPUB complet, ouvert, début et fin relus ; une seule image, la couverture composée par Project Gutenberg ; ni préface, ni illustrateur."
+   },
+   "miroir": true
+  },
+  {
+   "id": "austen-pride-and-prejudice",
+   "title": "Pride and Prejudice",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Jane Austen",
+     "role": "author",
+     "deathYear": 1817
+    },
+    {
+     "name": "Edmund Blair Leighton",
+     "role": "coverArtist",
+     "deathYear": 1922
+    }
+   ],
+   "firstPublished": 1813,
+   "genres": [
+    "roman",
+    "amour"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/text/colophon",
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://en.wikipedia.org/wiki/Edmund_Blair_Leighton"
+    ],
+    "note": "Couverture adaptée de « A Wet Sunday Morning » (1896) d'Edmund Blair Leighton (1852-1922). EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "shelley-frankenstein",
+   "title": "Frankenstein",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Mary Shelley",
+     "role": "author",
+     "deathYear": 1851
+    },
+    {
+     "name": "Percy Bysshe Shelley",
+     "role": "preface",
+     "deathYear": 1822
+    },
+    {
+     "name": "Giuseppe Arcimboldo",
+     "role": "coverArtist",
+     "deathYear": 1593
+    }
+   ],
+   "firstPublished": 1831,
+   "workYear": 1818,
+   "genres": [
+    "imaginaire",
+    "roman"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/mary-shelley/frankenstein",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/mary-shelley/frankenstein/downloads/mary-shelley_frankenstein.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/mary-shelley/frankenstein/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/mary-shelley/frankenstein/text/colophon",
+     "https://www.wikidata.org/wiki/Q47152",
+     "https://www.wikidata.org/wiki/Q93343",
+     "https://en.wikipedia.org/wiki/Giuseppe_Arcimboldo"
+    ],
+    "note": "Roman paru en 1818, texte de l'édition de 1831 (colophon) avec l'introduction de Mary Shelley et la préface de 1818 de Percy Bysshe Shelley ; couverture d'après Arcimboldo (1578). EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "dickens-a-christmas-carol",
+   "title": "A Christmas Carol",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Charles Dickens",
+     "role": "author",
+     "deathYear": 1870
+    },
+    {
+     "name": "Eastman Johnson",
+     "role": "coverArtist",
+     "deathYear": 1906
+    }
+   ],
+   "firstPublished": 1843,
+   "genres": [
+    "imaginaire",
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol/downloads/charles-dickens_a-christmas-carol.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol/text/colophon",
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://en.wikipedia.org/wiki/Eastman_Johnson"
+    ],
+    "note": "Préface de Dickens ; couverture adaptée de « The New Bonnet » (1876) d'Eastman Johnson ; aucune illustration intérieure. EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "doyle-the-adventures-of-sherlock-holmes",
+   "title": "The Adventures of Sherlock Holmes",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Arthur Conan Doyle",
+     "role": "author",
+     "deathYear": 1930
+    },
+    {
+     "name": "Thomas Eakins",
+     "role": "coverArtist",
+     "deathYear": 1916
+    }
+   ],
+   "firstPublished": 1892,
+   "genres": [
+    "policier",
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes/downloads/arthur-conan-doyle_the-adventures-of-sherlock-holmes.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes/text/colophon",
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://en.wikipedia.org/wiki/Thomas_Eakins"
+    ],
+    "note": "Recueil paru en 1892 ; couverture adaptée de « Music » (1904) de Thomas Eakins. EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "carroll-alices-adventures-in-wonderland",
+   "title": "Alice's Adventures in Wonderland",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Lewis Carroll",
+     "role": "author",
+     "deathYear": 1898
+    },
+    {
+     "name": "John Tenniel",
+     "role": "illustrator",
+     "deathYear": 1914
+    },
+    {
+     "name": "Ivan Shishkin",
+     "role": "coverArtist",
+     "deathYear": 1898
+    }
+   ],
+   "firstPublished": 1865,
+   "genres": [
+    "imaginaire",
+    "jeunesse"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel/downloads/lewis-carroll_alices-adventures-in-wonderland_john-tenniel.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel/text/colophon",
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://en.wikipedia.org/wiki/John_Tenniel",
+     "https://en.wikipedia.org/wiki/Ivan_Shishkin"
+    ],
+    "note": "Édition avec les illustrations de John Tenniel ; couverture d'après « Amanita » (1879) d'Ivan Chichkine ; gros fichier (18 Mo). EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "melville-moby-dick",
+   "title": "Moby-Dick",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Herman Melville",
+     "role": "author",
+     "deathYear": 1891
+    },
+    {
+     "name": "Albert Pinkham Ryder",
+     "role": "coverArtist",
+     "deathYear": 1917
+    }
+   ],
+   "firstPublished": 1851,
+   "genres": [
+    "aventure",
+    "roman"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/herman-melville/moby-dick",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/herman-melville/moby-dick/downloads/herman-melville_moby-dick.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/herman-melville/moby-dick/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/herman-melville/moby-dick/text/colophon",
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://www.wikidata.org/wiki/Q948598"
+    ],
+    "note": "Couverture adaptée de « The Flying Dutchman » (1887) d'Albert Pinkham Ryder. EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "stoker-dracula",
+   "title": "Dracula",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Bram Stoker",
+     "role": "author",
+     "deathYear": 1912
+    },
+    {
+     "name": "Joseph Magnus Stäck",
+     "role": "coverArtist",
+     "deathYear": 1868
+    }
+   ],
+   "firstPublished": 1897,
+   "genres": [
+    "imaginaire",
+    "roman"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/bram-stoker/dracula",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/bram-stoker/dracula/downloads/bram-stoker_dracula.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/bram-stoker/dracula/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/bram-stoker/dracula/text/colophon",
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://www.wikidata.org/wiki/Q6194139"
+    ],
+    "note": "Couverture adaptée d'un paysage de ruines au clair de lune (1850) de Joseph Magnus Stäck. EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "wilde-the-picture-of-dorian-gray",
+   "title": "The Picture of Dorian Gray",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Oscar Wilde",
+     "role": "author",
+     "deathYear": 1900
+    },
+    {
+     "name": "John Collier",
+     "role": "coverArtist",
+     "deathYear": 1934
+    }
+   ],
+   "firstPublished": 1890,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/downloads/oscar-wilde_the-picture-of-dorian-gray.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/text/colophon",
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://en.wikipedia.org/wiki/John_Collier_(painter)"
+    ],
+    "note": "Couverture adaptée de « The Garden » (1899) de John Collier (1850-1934). EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "woolf-mrs-dalloway",
+   "title": "Mrs Dalloway",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Virginia Woolf",
+     "role": "author",
+     "deathYear": 1941
+    },
+    {
+     "name": "Isaac Israëls",
+     "role": "coverArtist",
+     "deathYear": 1934
+    }
+   ],
+   "firstPublished": 1925,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/virginia-woolf/mrs-dalloway",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/virginia-woolf/mrs-dalloway/downloads/virginia-woolf_mrs-dalloway.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/virginia-woolf/mrs-dalloway/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/virginia-woolf/mrs-dalloway/text/colophon",
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://en.wikipedia.org/wiki/Isaac_Isra%C3%ABls"
+    ],
+    "note": "Roman paru en 1925, libre aux États-Unis depuis 2021 ; couverture d'après Isaac Israëls (1865-1934). EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "dostoevsky-crime-and-punishment",
+   "title": "Crime and Punishment",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Fyodor Dostoevsky",
+     "role": "author",
+     "deathYear": 1881
+    },
+    {
+     "name": "Constance Garnett",
+     "role": "translator",
+     "deathYear": 1946
+    },
+    {
+     "name": "Edvard Munch",
+     "role": "coverArtist",
+     "deathYear": 1944
+    }
+   ],
+   "firstPublished": 1914,
+   "workYear": 1866,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment/constance-garnett",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment/constance-garnett/downloads/fyodor-dostoevsky_crime-and-punishment_constance-garnett.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment/constance-garnett/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment/constance-garnett/text/colophon",
+     "https://www.wikidata.org/wiki/Q991",
+     "https://en.wikipedia.org/wiki/Constance_Garnett",
+     "https://en.wikipedia.org/wiki/Edvard_Munch"
+    ],
+    "note": "Traduction de Constance Garnett parue en 1914 (colophon), avec la préface de la traductrice ; couverture d'après un autoportrait de Munch (1895). EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "tolstoy-anna-karenina",
+   "title": "Anna Karenina",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Leo Tolstoy",
+     "role": "author",
+     "deathYear": 1910
+    },
+    {
+     "name": "Constance Garnett",
+     "role": "translator",
+     "deathYear": 1946
+    },
+    {
+     "name": "John Singer Sargent",
+     "role": "coverArtist",
+     "deathYear": 1925
+    }
+   ],
+   "firstPublished": 1901,
+   "workYear": 1878,
+   "genres": [
+    "roman",
+    "amour"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/leo-tolstoy/anna-karenina/constance-garnett",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/leo-tolstoy/anna-karenina/constance-garnett/downloads/leo-tolstoy_anna-karenina_constance-garnett.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/leo-tolstoy/anna-karenina/constance-garnett/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/leo-tolstoy/anna-karenina/constance-garnett/text/colophon",
+     "https://www.wikidata.org/wiki/Q7243",
+     "https://en.wikipedia.org/wiki/Constance_Garnett",
+     "https://en.wikipedia.org/wiki/John_Singer_Sargent"
+    ],
+    "note": "Traduction de Constance Garnett parue en 1901 (colophon) ; couverture d'après un portrait de Sargent (1893). EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "stevenson-treasure-island",
+   "title": "Treasure Island",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Robert Louis Stevenson",
+     "role": "author",
+     "deathYear": 1894
+    },
+    {
+     "name": "N. C. Wyeth",
+     "role": "coverArtist",
+     "deathYear": 1945
+    }
+   ],
+   "firstPublished": 1883,
+   "genres": [
+    "aventure",
+    "jeunesse"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island/downloads/robert-louis-stevenson_treasure-island.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island/text/colophon",
+     "https://www.wikidata.org/wiki/Q1512",
+     "https://www.wikidata.org/wiki/Q185118",
+     "https://en.wikipedia.org/wiki/N._C._Wyeth"
+    ],
+    "note": "Écrit en 1881 (colophon), paru en volume en 1883 (Wikidata) ; couverture d'après N. C. Wyeth (1911), mort en 1945, libre en France depuis 2016. EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "bronte-jane-eyre",
+   "title": "Jane Eyre",
+   "language": "en",
+   "contributors": [
+    {
+     "name": "Charlotte Brontë",
+     "role": "author",
+     "deathYear": 1855
+    },
+    {
+     "name": "Vilhelm Hammershøi",
+     "role": "coverArtist",
+     "deathYear": 1916
+    }
+   ],
+   "firstPublished": 1847,
+   "genres": [
+    "roman",
+    "amour"
+   ],
+   "source": {
+    "name": "Standard Ebooks",
+    "page": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre",
+    "license": "CC0 1.0 pour le travail de Standard Ebooks ; texte et tableau de couverture du domaine public"
+   },
+   "epubUrl": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre/downloads/charlotte-bronte_jane-eyre.epub?source=download",
+   "mirrorUrls": [],
+   "coverUrl": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre/downloads/cover-thumbnail.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre/text/colophon",
+     "https://www.wikidata.org/wiki/Q127332",
+     "https://en.wikipedia.org/wiki/Vilhelm_Hammersh%C3%B8i"
+    ],
+    "note": "Roman paru en 1847 ; couverture d'après « Portrait of a Young Girl » (1903-1904) de Vilhelm Hammershøi. EPUB contrôlé le 20/11/2026 : réponse 206, type application/epub+zip, signature PK\\x03\\x04 sur le lien direct avec ?source=download (sans ce paramètre, le site renvoie une page HTML) ; vignette 200 image/jpeg ; page du livre 200. Année et tableau de couverture lus dans le colophon ; table des matières relue (textes de l'auteur, notes de fin de Standard Ebooks sous CC0) ; images de l'EPUB listées par son répertoire zip (couverture, logo et page de titre de Standard Ebooks, sauf mention ci-dessus)."
+   },
+   "miroir": true
+  },
+  {
+   "id": "goethe-faust-erster-teil",
+   "title": "Faust. Der Tragödie erster Teil",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Johann Wolfgang von Goethe",
+     "role": "author",
+     "deathYear": 1832
+    }
+   ],
+   "firstPublished": 1808,
+   "genres": [
+    "theatre"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/2229",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/2229/pg2229-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/2229/pg2229.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/2229/pg2229-images.html",
+     "https://www.wikidata.org/wiki/Q13221881",
+     "https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die"
+    ],
+    "note": "Première partie parue en 1808, sans préliminaires ajoutés. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/2229/pg2229-images-3.epub",
+     "https://www.gutenberg.org/ebooks/2229"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "kafka-die-verwandlung",
+   "title": "Die Verwandlung",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Franz Kafka",
+     "role": "author",
+     "deathYear": 1924
+    }
+   ],
+   "firstPublished": 1915,
+   "genres": [
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/22367",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/22367/pg22367-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/22367/pg22367.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/22367/pg22367-images.html",
+     "https://www.wikidata.org/wiki/Q184222",
+     "https://de.wikipedia.org/wiki/Die_Verwandlung"
+    ],
+    "note": "Récit paru en 1915 ; texte de l'édition Kurt Wolff de 1917 (page de titre typographique, sans illustration). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/22367/pg22367-images-3.epub",
+     "https://www.gutenberg.org/ebooks/22367"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "mann-der-tod-in-venedig",
+   "title": "Der Tod in Venedig",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Thomas Mann",
+     "role": "author",
+     "deathYear": 1955
+    }
+   ],
+   "firstPublished": 1912,
+   "genres": [
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/12108",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/12108/pg12108-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/12108/pg12108.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/12108/pg12108-images.html",
+     "https://www.wikidata.org/wiki/Q828296",
+     "https://de.wikipedia.org/wiki/Der_Tod_in_Venedig",
+     "https://en.wikipedia.org/wiki/Thomas_Mann"
+    ],
+    "note": "Texte de l'édition Hyperion de 1912 (note de la source). Mann est mort le 12/08/1955 : libre en France depuis le 1er janvier 2026 seulement. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/12108/pg12108-images-3.epub",
+     "https://www.gutenberg.org/ebooks/12108"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "fontane-effi-briest",
+   "title": "Effi Briest",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Theodor Fontane",
+     "role": "author",
+     "deathYear": 1898
+    }
+   ],
+   "firstPublished": 1895,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/5323",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/5323/pg5323-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/5323/pg5323.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/5323/pg5323-images.html",
+     "https://www.wikidata.org/wiki/Q1296168",
+     "https://de.wikipedia.org/wiki/Effi_Briest"
+    ],
+    "note": "Paru en revue en 1894-1895, en volume en octobre 1895 (Wikipédia). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/5323/pg5323-images-3.epub",
+     "https://www.gutenberg.org/ebooks/5323"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "busch-max-und-moritz",
+   "title": "Max und Moritz",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Wilhelm Busch",
+     "role": "author",
+     "deathYear": 1908
+    },
+    {
+     "name": "Wilhelm Busch",
+     "role": "illustrator",
+     "deathYear": 1908
+    }
+   ],
+   "firstPublished": 1865,
+   "genres": [
+    "jeunesse",
+    "humour"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/17161",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/17161/pg17161-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/17161/pg17161.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/17161/pg17161-images.html",
+     "https://www.wikidata.org/wiki/Q316894",
+     "https://de.wikipedia.org/wiki/Max_und_Moritz"
+    ],
+    "note": "Histoire en images de 1865 ; les 96 images de l'EPUB sont le titre et les dessins de Busch (édition Braun und Schneider de 1906, 53e tirage) ; 12 Mo. Seule une note technique du transcripteur est ajoutée. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/17161/pg17161-images-3.epub",
+     "https://www.gutenberg.org/ebooks/17161"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "zweig-brennendes-geheimnis",
+   "title": "Brennendes Geheimnis",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Stefan Zweig",
+     "role": "author",
+     "deathYear": 1942
+    }
+   ],
+   "firstPublished": 1911,
+   "genres": [
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/24173",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/24173/pg24173-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/24173/pg24173.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/24173/pg24173-images.html",
+     "https://de.wikipedia.org/wiki/Brennendes_Geheimnis"
+    ],
+    "note": "Nouvelle parue en 1911 (Wikipédia) ; texte d'une édition de l'Insel-Verlag (16e-25e mille). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/24173/pg24173-images-3.epub",
+     "https://www.gutenberg.org/ebooks/24173"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "heine-buch-der-lieder",
+   "title": "Buch der Lieder",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Heinrich Heine",
+     "role": "author",
+     "deathYear": 1856
+    }
+   ],
+   "firstPublished": 1827,
+   "genres": [
+    "poesie"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/3498",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/3498/pg3498-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/3498/pg3498.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/3498/pg3498-images.html",
+     "https://www.wikidata.org/wiki/Q44403",
+     "https://de.wikipedia.org/wiki/Buch_der_Lieder"
+    ],
+    "note": "Recueil paru en 1827 ; la source reprend la préface de Heine à la troisième édition. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/3498/pg3498-images-3.epub",
+     "https://www.gutenberg.org/ebooks/3498"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "schiller-die-raeuber",
+   "title": "Die Räuber",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Friedrich Schiller",
+     "role": "author",
+     "deathYear": 1805
+    }
+   ],
+   "firstPublished": 1805,
+   "workYear": 1781,
+   "genres": [
+    "theatre"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/47804",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/47804/pg47804-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/47804/pg47804.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/47804/pg47804-images.html",
+     "https://www.wikidata.org/wiki/Q466333",
+     "https://www.wikidata.org/wiki/Q22670"
+    ],
+    "note": "Drame paru en 1781-1782 ; texte de la « neue verbesserte Auflage » (Cotta, Tübingen, 1805), page de titre typographique. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/47804/pg47804-images-3.epub",
+     "https://www.gutenberg.org/ebooks/47804"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "rilke-die-aufzeichnungen-des-malte-laurids-brigge",
+   "title": "Die Aufzeichnungen des Malte Laurids Brigge",
+   "language": "de",
+   "contributors": [
+    {
+     "name": "Rainer Maria Rilke",
+     "role": "author",
+     "deathYear": 1926
+    }
+   ],
+   "firstPublished": 1910,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/2188",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/2188/pg2188-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/2188/pg2188.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/2188/pg2188-images.html",
+     "https://www.wikidata.org/wiki/Q968544",
+     "https://www.wikidata.org/wiki/Q76483"
+    ],
+    "note": "Roman paru en 1910 ; l'avertissement cité vient d'une lettre de Rilke (1912). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/2188/pg2188-images-3.epub",
+     "https://www.gutenberg.org/ebooks/2188"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "cervantes-don-quijote",
+   "title": "Don Quijote de la Mancha",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Miguel de Cervantes Saavedra",
+     "role": "author",
+     "deathYear": 1616
+    }
+   ],
+   "firstPublished": 1615,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/2000",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/2000/pg2000-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/2000/pg2000.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/2000/pg2000-images.html",
+     "https://www.wikidata.org/wiki/Q480"
+    ],
+    "note": "Première partie en 1605, seconde en 1615 (Wikidata) ; préliminaires d'époque seulement. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/2000/pg2000-images-3.epub",
+     "https://www.gutenberg.org/ebooks/2000"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "galdos-fortunata-y-jacinta",
+   "title": "Fortunata y Jacinta",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Benito Pérez Galdós",
+     "role": "author",
+     "deathYear": 1920
+    }
+   ],
+   "firstPublished": 1887,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/17013",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/17013/pg17013-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/17013/pg17013.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/17013/pg17013-images.html",
+     "https://www.wikidata.org/wiki/Q3815979",
+     "https://www.wikidata.org/wiki/Q189869"
+    ],
+    "note": "Édition de La Guirnalda, Madrid, 1887 (page de titre). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/17013/pg17013-images-3.epub",
+     "https://www.gutenberg.org/ebooks/17013"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "galdos-marianela",
+   "title": "Marianela",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Benito Pérez Galdós",
+     "role": "author",
+     "deathYear": 1920
+    }
+   ],
+   "firstPublished": 1878,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/17340",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/17340/pg17340-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/17340/pg17340.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/17340/pg17340-images.html",
+     "https://www.wikidata.org/wiki/Q6762098",
+     "https://www.wikidata.org/wiki/Q189869"
+    ],
+    "note": "Édition de La Guirnalda, Madrid, 1878 ; couverture d'époque à motifs décoratifs. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/17340/pg17340-images-3.epub",
+     "https://www.gutenberg.org/ebooks/17340"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "clarin-la-regenta",
+   "title": "La Regenta",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Leopoldo Alas «Clarín»",
+     "role": "author",
+     "deathYear": 1901
+    },
+    {
+     "name": "Benito Pérez Galdós",
+     "role": "preface",
+     "deathYear": 1920
+    },
+    {
+     "name": "Joan Llimona",
+     "role": "coverArtist",
+     "deathYear": 1926
+    }
+   ],
+   "firstPublished": 1901,
+   "workYear": 1885,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/17073",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/17073/pg17073-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/17073/pg17073.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/17073/pg17073-images.html",
+     "https://www.wikidata.org/wiki/Q1784466",
+     "https://www.wikidata.org/wiki/Q312747",
+     "https://www.wikidata.org/wiki/Q189869"
+    ],
+    "note": "Roman paru en 1884-1885 ; texte de l'édition Fernando Fé (page de titre : 1900) avec le prologue signé « B. Pérez Galdós, Madrid, enero de 1901 », d'où l'année retenue. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/17073/pg17073-images-3.epub",
+     "https://www.gutenberg.org/ebooks/17073"
+    ]
+   },
+   "miroir": true,
+   "coverAsset": "assets/classics/couvertures/clarin-la-regenta.jpg"
+  },
+  {
+   "id": "blasco-ibanez-la-barraca",
+   "title": "La barraca",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Vicente Blasco Ibáñez",
+     "role": "author",
+     "deathYear": 1928
+    }
+   ],
+   "firstPublished": 1898,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/14944",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/14944/pg14944-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/14944/pg14944.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/14944/pg14944-images.html",
+     "https://www.wikidata.org/wiki/Q467719",
+     "https://www.wikidata.org/wiki/Q219646"
+    ],
+    "note": "Roman paru en 1898 ; édition des œuvres complètes (la liste des traductions en tête ne contient que des titres). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/14944/pg14944-images-3.epub",
+     "https://www.gutenberg.org/ebooks/14944"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "blasco-ibanez-los-cuatro-jinetes-del-apocalipsis",
+   "title": "Los cuatro jinetes del Apocalipsis",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Vicente Blasco Ibáñez",
+     "role": "author",
+     "deathYear": 1928
+    }
+   ],
+   "firstPublished": 1916,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/24536",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/24536/pg24536-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/24536/pg24536.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/24536/pg24536-images.html",
+     "https://www.wikidata.org/wiki/Q9024244",
+     "https://www.wikidata.org/wiki/Q219646"
+    ],
+    "note": "Roman paru en 1916 ; texte de l'édition Prometeo (copyright 1919) ; note du transcripteur seulement. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/24536/pg24536-images-3.epub",
+     "https://www.gutenberg.org/ebooks/24536"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "unamuno-niebla",
+   "title": "Niebla",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Miguel de Unamuno",
+     "role": "author",
+     "deathYear": 1936
+    }
+   ],
+   "firstPublished": 1914,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/49836",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/49836/pg49836-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/49836/pg49836.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/49836/pg49836-images.html",
+     "https://www.wikidata.org/wiki/Q2604439",
+     "https://www.wikidata.org/wiki/Q185085"
+    ],
+    "note": "Édition Renacimiento de 1914 (page de titre avec marque d'éditeur) ; le prologue signé « Víctor Goti » est un personnage d'Unamuno. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/49836/pg49836-images-3.epub",
+     "https://www.gutenberg.org/ebooks/49836"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "hernandez-el-gaucho-martin-fierro",
+   "title": "El gaucho Martín Fierro",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "José Hernández",
+     "role": "author",
+     "deathYear": 1886
+    }
+   ],
+   "firstPublished": 1872,
+   "genres": [
+    "poesie"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/14765",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/14765/pg14765-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/14765/pg14765.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/14765/pg14765-images.html",
+     "https://www.wikidata.org/wiki/Q832330",
+     "https://www.wikidata.org/wiki/Q377623"
+    ],
+    "note": "Édition de La Pampa, Buenos Aires, 1872, avec la lettre de l'auteur. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/14765/pg14765-images-3.epub",
+     "https://www.gutenberg.org/ebooks/14765"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "valera-pepita-jimenez",
+   "title": "Pepita Jiménez",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Juan Valera",
+     "role": "author",
+     "deathYear": 1905
+    }
+   ],
+   "firstPublished": 1874,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/17223",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/17223/pg17223-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/17223/pg17223.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/17223/pg17223-images.html",
+     "https://www.wikidata.org/wiki/Q5562244"
+    ],
+    "note": "Édition de Madrid, 1874 (page de titre). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/17223/pg17223-images-3.epub",
+     "https://www.gutenberg.org/ebooks/17223"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "quiroga-cuentos-de-amor-de-locura-y-de-muerte",
+   "title": "Cuentos de amor de locura y de muerte",
+   "language": "es",
+   "contributors": [
+    {
+     "name": "Horacio Quiroga",
+     "role": "author",
+     "deathYear": 1937
+    }
+   ],
+   "firstPublished": 1917,
+   "genres": [
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/13507",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/13507/pg13507-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/13507/pg13507.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/13507/pg13507-images.html",
+     "https://www.wikidata.org/wiki/Q2918088",
+     "https://www.wikidata.org/wiki/Q16864"
+    ],
+    "note": "Recueil paru en 1917 (page de titre et Wikidata). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/13507/pg13507-images-3.epub",
+     "https://www.gutenberg.org/ebooks/13507"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "dante-divina-commedia",
+   "title": "La Divina Commedia",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Dante Alighieri",
+     "role": "author",
+     "deathYear": 1321
+    }
+   ],
+   "firstPublished": 1321,
+   "genres": [
+    "poesie"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/1000",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/1000/pg1000-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/1000/pg1000.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/1000/pg1000-images.html",
+     "https://it.wikipedia.org/wiki/Divina_Commedia"
+    ],
+    "note": "Poème achevé avant la mort de Dante (1321) ; texte seul, sans commentaire. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/1000/pg1000-images-3.epub",
+     "https://www.gutenberg.org/ebooks/1000"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "ariosto-orlando-furioso",
+   "title": "Orlando furioso",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Ludovico Ariosto",
+     "role": "author",
+     "deathYear": 1533
+    }
+   ],
+   "firstPublished": 1532,
+   "genres": [
+    "poesie"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/3747",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/3747/pg3747-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/3747/pg3747.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/3747/pg3747-images.html",
+     "https://www.wikidata.org/wiki/Q48922"
+    ],
+    "note": "Édition définitive de 1532 (Wikidata : 1516, 1532) ; couverture typographique. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/3747/pg3747-images-3.epub",
+     "https://www.gutenberg.org/ebooks/3747"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "pirandello-sei-personaggi-in-cerca-d-autore",
+   "title": "Sei personaggi in cerca d'autore",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Luigi Pirandello",
+     "role": "author",
+     "deathYear": 1936
+    }
+   ],
+   "firstPublished": 1921,
+   "genres": [
+    "theatre"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/18457",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/18457/pg18457-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/18457/pg18457.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/18457/pg18457-images.html",
+     "https://www.wikidata.org/wiki/Q641651"
+    ],
+    "note": "Pièce de 1921, texte seul. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/18457/pg18457-images-3.epub",
+     "https://www.gutenberg.org/ebooks/18457"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "pirandello-enrico-iv",
+   "title": "Enrico IV",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Luigi Pirandello",
+     "role": "author",
+     "deathYear": 1936
+    }
+   ],
+   "firstPublished": 1922,
+   "genres": [
+    "theatre"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/18456",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/18456/pg18456-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/18456/pg18456.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/18456/pg18456-images.html",
+     "https://www.wikidata.org/wiki/Q667340"
+    ],
+    "note": "Pièce de 1922, texte seul. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/18456/pg18456-images-3.epub",
+     "https://www.gutenberg.org/ebooks/18456"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "pirandello-l-umorismo",
+   "title": "L'umorismo",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Luigi Pirandello",
+     "role": "author",
+     "deathYear": 1936
+    }
+   ],
+   "firstPublished": 1920,
+   "workYear": 1908,
+   "genres": [
+    "idees"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/56958",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/56958/pg56958-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/56958/pg56958.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/56958/pg56958-images.html",
+     "https://www.wikidata.org/wiki/Q42193740"
+    ],
+    "note": "Essai paru en 1908 ; texte de la seconde édition augmentée (Battistelli, Florence, 1920, page de titre). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/56958/pg56958-images-3.epub",
+     "https://www.gutenberg.org/ebooks/56958"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "salgari-la-favorita-del-mahdi",
+   "title": "La favorita del Mahdi",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Emilio Salgari",
+     "role": "author",
+     "deathYear": 1911
+    }
+   ],
+   "firstPublished": 1887,
+   "genres": [
+    "aventure",
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/25180",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/25180/pg25180-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/25180/pg25180.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/25180/pg25180-images.html",
+     "https://www.wikidata.org/wiki/Q3822291"
+    ],
+    "note": "Roman paru en 1887 ; texte de l'édition Bietti de 1911, sans illustration. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/25180/pg25180-images-3.epub",
+     "https://www.gutenberg.org/ebooks/25180"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "deledda-dopo-il-divorzio",
+   "title": "Dopo il divorzio",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Grazia Deledda",
+     "role": "author",
+     "deathYear": 1936
+    }
+   ],
+   "firstPublished": 1902,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/43226",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/43226/pg43226-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/43226/pg43226.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/43226/pg43226-images.html",
+     "https://www.wikidata.org/wiki/Q4690699"
+    ],
+    "note": "Édition Roux e Viarengo de 1902 (page de titre avec marque d'éditeur). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/43226/pg43226-images-3.epub",
+     "https://www.gutenberg.org/ebooks/43226"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "fogazzaro-il-mistero-del-poeta",
+   "title": "Il mistero del poeta",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Antonio Fogazzaro",
+     "role": "author",
+     "deathYear": 1911
+    }
+   ],
+   "firstPublished": 1888,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/22504",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/22504/pg22504-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/22504/pg22504.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/22504/pg22504-images.html",
+     "https://www.wikidata.org/wiki/Q16963587",
+     "https://www.wikidata.org/wiki/Q470067"
+    ],
+    "note": "Édition Galli de 1888 avec la lettre-introduction de Fogazzaro. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/22504/pg22504-images-3.epub",
+     "https://www.gutenberg.org/ebooks/22504"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "serao-piccole-anime",
+   "title": "Piccole anime",
+   "language": "it",
+   "contributors": [
+    {
+     "name": "Matilde Serao",
+     "role": "author",
+     "deathYear": 1927
+    }
+   ],
+   "firstPublished": 1890,
+   "genres": [
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/42416",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/42416/pg42416-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/42416/pg42416.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/42416/pg42416-images.html",
+     "https://www.wikidata.org/wiki/Q384594"
+    ],
+    "note": "Texte de l'édition Galli de 1890 (année lue sur la page de titre ; une édition antérieure existe) ; images : marque d'éditeur et ornements typographiques. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/42416/pg42416-images-3.epub",
+     "https://www.gutenberg.org/ebooks/42416"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "machado-de-assis-dom-casmurro",
+   "title": "Dom Casmurro",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Machado de Assis",
+     "role": "author",
+     "deathYear": 1908
+    }
+   ],
+   "firstPublished": 1899,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/55752",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/55752/pg55752-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/55752/pg55752.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/55752/pg55752-images.html",
+     "https://www.wikidata.org/wiki/Q1236531"
+    ],
+    "note": "Édition Garnier de 1899 (page de titre typographique). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/55752/pg55752-images-3.epub",
+     "https://www.gutenberg.org/ebooks/55752"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "machado-de-assis-memorias-postumas-de-bras-cubas",
+   "title": "Memórias póstumas de Brás Cubas",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Machado de Assis",
+     "role": "author",
+     "deathYear": 1908
+    }
+   ],
+   "firstPublished": 1881,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/54829",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/54829/pg54829-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/54829/pg54829.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/54829/pg54829-images.html",
+     "https://www.wikidata.org/wiki/Q1464493"
+    ],
+    "note": "Édition de la Typographia Nacional, 1881 (page de titre). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/54829/pg54829-images-3.epub",
+     "https://www.gutenberg.org/ebooks/54829"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "machado-de-assis-quincas-borba",
+   "title": "Quincas Borba",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Machado de Assis",
+     "role": "author",
+     "deathYear": 1908
+    }
+   ],
+   "firstPublished": 1891,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/55682",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/55682/pg55682-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/55682/pg55682.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/55682/pg55682-images.html",
+     "https://www.wikidata.org/wiki/Q240087"
+    ],
+    "note": "Édition Garnier de 1891 (page de titre). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/55682/pg55682-images-3.epub",
+     "https://www.gutenberg.org/ebooks/55682"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "camoes-os-lusiadas",
+   "title": "Os Lusíadas",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Luís de Camões",
+     "role": "author",
+     "deathYear": 1580
+    }
+   ],
+   "firstPublished": 1572,
+   "genres": [
+    "poesie"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/3333",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/3333/pg3333-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/3333/pg3333.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/3333/pg3333-images.html",
+     "https://www.wikidata.org/wiki/Q781898"
+    ],
+    "note": "Épopée parue en 1572, texte seul. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/3333/pg3333-images-3.epub",
+     "https://www.gutenberg.org/ebooks/3333"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "azevedo-o-cortico",
+   "title": "O cortiço",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Aluísio Azevedo",
+     "role": "author",
+     "deathYear": 1913
+    }
+   ],
+   "firstPublished": 1890,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/69187",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/69187/pg69187-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/69187/pg69187.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/69187/pg69187-images.html",
+     "https://www.wikidata.org/wiki/Q3285425"
+    ],
+    "note": "Roman paru en 1890 ; texte de la quatrième édition Garnier (page de titre typographique). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/69187/pg69187-images-3.epub",
+     "https://www.gutenberg.org/ebooks/69187"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "castelo-branco-amor-de-perdicao",
+   "title": "Amor de perdição",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Camilo Castelo Branco",
+     "role": "author",
+     "deathYear": 1890
+    }
+   ],
+   "firstPublished": 1862,
+   "genres": [
+    "roman",
+    "amour"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/16425",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/16425/pg16425-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/16425/pg16425.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/16425/pg16425-images.html",
+     "https://www.wikidata.org/wiki/Q3614519"
+    ],
+    "note": "Édition de Porto, 1862, avec la préface de l'auteur. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/16425/pg16425-images-3.epub",
+     "https://www.gutenberg.org/ebooks/16425"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "queiros-os-maias",
+   "title": "Os Maias",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Eça de Queirós",
+     "role": "author",
+     "deathYear": 1900
+    }
+   ],
+   "firstPublished": 1888,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/40409",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/40409/pg40409-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/40409/pg40409.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/40409/pg40409-images.html",
+     "https://www.wikidata.org/wiki/Q3057582"
+    ],
+    "note": "Édition Chardron de 1888 ; seule une note technique de la transcriptrice est ajoutée. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/40409/pg40409-images-3.epub",
+     "https://www.gutenberg.org/ebooks/40409"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "queiros-o-crime-do-padre-amaro",
+   "title": "O crime do padre Amaro",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Eça de Queirós",
+     "role": "author",
+     "deathYear": 1900
+    }
+   ],
+   "firstPublished": 1880,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/31971",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/31971/pg31971-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/31971/pg31971.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/31971/pg31971-images.html",
+     "https://www.wikidata.org/wiki/Q3282044"
+    ],
+    "note": "Première version 1875 ; texte refondu de 1880 (note de l'auteur datée du 1er janvier 1880), troisième édition Chardron de 1889 (monogramme d'éditeur) ; seule une note technique de la transcriptrice est ajoutée. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/31971/pg31971-images-3.epub",
+     "https://www.gutenberg.org/ebooks/31971"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "lima-barreto-triste-fim-de-policarpo-quaresma",
+   "title": "Triste fim de Policarpo Quaresma",
+   "language": "pt",
+   "contributors": [
+    {
+     "name": "Lima Barreto",
+     "role": "author",
+     "deathYear": 1922
+    }
+   ],
+   "firstPublished": 1915,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/67535",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/67535/pg67535-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/67535/pg67535.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/67535/pg67535-images.html",
+     "https://www.wikidata.org/wiki/Q7844169"
+    ],
+    "note": "Édition de Rio de Janeiro, 1915 (page de titre typographique). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/67535/pg67535-images-3.epub",
+     "https://www.gutenberg.org/ebooks/67535"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "akutagawa-rashomon",
+   "title": "羅生門",
+   "language": "ja",
+   "contributors": [
+    {
+     "name": "芥川龍之介 (Akutagawa Ryūnosuke)",
+     "role": "author",
+     "deathYear": 1927
+    }
+   ],
+   "firstPublished": 1917,
+   "genres": [
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/1982",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/1982/pg1982-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/1982/pg1982.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/1982/pg1982-images.html",
+     "https://www.wikidata.org/wiki/Q1076912",
+     "https://en.wikipedia.org/wiki/Ry%C5%ABnosuke_Akutagawa"
+    ],
+    "note": "Nouvelle parue en 1915 ; texte de l'édition de 1917. Le numériseur (Rick Davis) a modernisé l'orthographe et ajouté des lectures entre parenthèses : apport technique jugé sans création, choix à confirmer par le fondateur. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/1982/pg1982-images-3.epub",
+     "https://www.gutenberg.org/ebooks/1982"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "andreyev-kessho-ki",
+   "title": "血笑記",
+   "language": "ja",
+   "contributors": [
+    {
+     "name": "Leonid Andreyev",
+     "role": "author",
+     "deathYear": 1919
+    },
+    {
+     "name": "二葉亭四迷 (Futabatei Shimei)",
+     "role": "translator",
+     "deathYear": 1909
+    }
+   ],
+   "firstPublished": 1908,
+   "workYear": 1905,
+   "genres": [
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/34013",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/34013/pg34013-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/34013/pg34013.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/34013/pg34013-images.html",
+     "https://www.wikidata.org/wiki/Q4239720",
+     "https://www.wikidata.org/wiki/Q22665"
+    ],
+    "note": "Traduction par Futabatei Shimei du « Rire rouge » (Wikidata : 1905) ; achevé d'imprimer du 8 août 1908 (明治四十一年, 易風社) lu à la fin de la source. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/34013/pg34013-images-3.epub",
+     "https://www.gutenberg.org/ebooks/34013"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "cao-xueqin-hong-lou-meng",
+   "title": "紅樓夢",
+   "language": "zh",
+   "contributors": [
+    {
+     "name": "曹雪芹 (Cao Xueqin)",
+     "role": "author",
+     "deathYear": 1765
+    },
+    {
+     "name": "高鶚 (Gao E)",
+     "role": "author",
+     "deathYear": 1815
+    },
+    {
+     "name": "程偉元 (Cheng Weiyuan)",
+     "role": "editor",
+     "deathYear": 1818
+    }
+   ],
+   "firstPublished": 1792,
+   "genres": [
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/24264",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/24264/pg24264-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/24264/pg24264.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/24264/pg24264-images.html",
+     "https://www.wikidata.org/wiki/Q8265",
+     "https://en.wikipedia.org/wiki/Cao_Xueqin",
+     "https://www.wikidata.org/wiki/Q5521590",
+     "https://www.wikidata.org/wiki/Q15930462"
+    ],
+    "note": "Roman imprimé par Cheng Weiyuan et Gao E (Wikidata : 1792) ; les deux éditeurs sont comptés par prudence ; décès de Cao Xueqin pris au plus tard (1765, Wikipédia). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/24264/pg24264-images-3.epub",
+     "https://www.gutenberg.org/ebooks/24264"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "wu-chengen-xi-you-ji",
+   "title": "西遊記",
+   "language": "zh",
+   "contributors": [
+    {
+     "name": "吳承恩 (Wu Cheng'en)",
+     "role": "author",
+     "deathYear": 1582
+    }
+   ],
+   "firstPublished": 1592,
+   "genres": [
+    "imaginaire",
+    "aventure"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/23962",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/23962/pg23962-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/23962/pg23962.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/23962/pg23962-images.html",
+     "https://www.wikidata.org/wiki/Q70784",
+     "https://www.wikidata.org/wiki/Q228889"
+    ],
+    "note": "Roman publié en 1592 (Wikidata). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/23962/pg23962-images-3.epub",
+     "https://www.gutenberg.org/ebooks/23962"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "shi-naian-shui-hu-zhuan",
+   "title": "水滸傳",
+   "language": "zh",
+   "contributors": [
+    {
+     "name": "施耐庵 (Shi Nai'an)",
+     "role": "author",
+     "deathYear": 1372
+    },
+    {
+     "name": "金聖歎 (Jin Shengtan)",
+     "role": "editor",
+     "deathYear": 1661
+    }
+   ],
+   "firstPublished": 1400,
+   "genres": [
+    "aventure",
+    "roman"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/23863",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/23863/pg23863-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/23863/pg23863.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/23863/pg23863-images.html",
+     "https://www.wikidata.org/wiki/Q70827",
+     "https://en.wikipedia.org/wiki/Shi_Nai%27an",
+     "https://en.wikipedia.org/wiki/Jin_Shengtan"
+    ],
+    "note": "Roman des XIVe-XVe siècles (Wikidata : 1400) ; texte de la version de Jin Shengtan (prologue 楔子), éditeur mort en 1661 ; décès de Shi Nai'an pris au plus tard (vers 1372, Wikipédia). EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/23863/pg23863-images-3.epub",
+     "https://www.gutenberg.org/ebooks/23863"
+    ]
+   },
+   "miroir": true
+  },
+  {
+   "id": "lu-xun-panghuang",
+   "title": "徬徨",
+   "language": "zh",
+   "contributors": [
+    {
+     "name": "魯迅 (Lu Xun)",
+     "role": "author",
+     "deathYear": 1936
+    },
+    {
+     "name": "Tao Yuanqing",
+     "role": "coverArtist",
+     "deathYear": 1929
+    }
+   ],
+   "firstPublished": 1926,
+   "genres": [
+    "nouvelles"
+   ],
+   "source": {
+    "name": "Project Gutenberg (miroir PGLAF)",
+    "page": "https://www.gutenberg.org/ebooks/24042",
+    "license": "Domaine public aux États-Unis ; licence Project Gutenberg (https://www.gutenberg.org/policy/license.html), téléchargement direct par le lecteur"
+   },
+   "epubUrl": "https://gutenberg.pglaf.org/cache/epub/24042/pg24042-images-3.epub",
+   "mirrorUrls": [],
+   "coverUrl": "https://gutenberg.pglaf.org/cache/epub/24042/pg24042.cover.medium.jpg",
+   "verification": {
+    "checkedOn": "2026-11-20",
+    "sources": [
+     "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+     "https://gutenberg.pglaf.org/cache/epub/24042/pg24042-images.html",
+     "https://www.wikidata.org/wiki/Q11070132",
+     "https://en.wikipedia.org/wiki/Lu_Xun"
+    ],
+    "note": "Recueil de nouvelles paru en 1926 ; Lu Xun mort en 1936, libre en France depuis 2007. EPUB contrôlé le 20/11/2026 : réponse 206 et signature zip PK\\x03\\x04 sur gutenberg.pglaf.org (miroir de la fondation Gutenberg ; aleph.pglaf.org est la même machine, donc aucune copie indépendante), vignette 200 image/jpeg. www.gutenberg.org était en maintenance (503, retry-after 6 h) ce jour-là : ses liens restent hors des téléchargements tant qu'ils ne sont pas contrôlés. Dates des personnes : catalogue Project Gutenberg (pg_catalog.csv), recoupées par les autres sources citées. Page de titre et préliminaires lus dans les 45 premiers Ko du HTML de la source (entités décodées) ; images de l'EPUB listées par son répertoire zip : une couverture générée par Gutenberg ou une page de titre d'époque, sauf mention ci-dessus, et toute image non créditée regardée une à une.",
+    "unverifiedUrls": [
+     "https://www.gutenberg.org/cache/epub/24042/pg24042-images-3.epub",
+     "https://www.gutenberg.org/ebooks/24042"
+    ]
+   },
+   "miroir": true,
+   "coverAsset": "assets/classics/couvertures/lu-xun-panghuang.jpg"
+  }
+ ]
+}
